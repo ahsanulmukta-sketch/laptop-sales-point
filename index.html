@@ -199,7 +199,7 @@ footer{background:var(--nav2);color:#ddd;padding:38px 14px 24px}
 }
 @media(max-width:700px){.bbar{display:grid}body{padding-bottom:58px}.cgrid{gap:10px}.cc{min-height:0;padding:12px}.cc h3{font-size:16px}.mos .im{height:70px}.dg{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr);gap:8px}.grid.list .pc{flex-direction:column}.grid.list .pimg{width:100%}.pimg img{height:140px}.pp .a{font-size:20px}.fwa{bottom:70px}.mini{flex-basis:150px}.box{padding:14px 12px}}
 .devb{display:inline-flex;gap:6px;margin-right:6px;vertical-align:middle}.devb button{background:#fff;border:1px solid var(--line);border-radius:20px;padding:5px 12px;font-size:13px;cursor:pointer;color:var(--text)}.devb button.on{background:var(--nav2);color:#fff;border-color:var(--nav2)}
-</style>
+.adbox{padding:12px 14px;background:linear-gradient(135deg,#232f3e,#37475a);border-radius:12px;color:#fff}.adhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;color:#ffd814}.adhead span{font-size:11px;color:#bbb;text-transform:uppercase;letter-spacing:.5px}.adgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;transition:opacity .4s}.adgrid .mini{background:#fff;color:var(--text);border-radius:10px;padding:10px;min-width:0;flex:none;width:auto}.adgrid .im{height:120px}@media(max-width:700px){.adgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.adgrid .im{height:100px}}.feat .fi{background:linear-gradient(135deg,#232f3e,#37475a);color:#fff;border-radius:12px;padding:18px 14px;box-shadow:0 4px 14px rgba(0,0,0,.18);border:0}.feat .fi b{color:#ffd814;font-size:15px}.feat .fi span{color:#ddd;font-size:13px}.feat .ic{font-size:34px;margin-bottom:6px}</style>
 </head>
 <body>
 <div class="strip" id="stripW"><div id="strip"></div></div>
@@ -229,11 +229,11 @@ footer{background:var(--nav2);color:#ddd;padding:38px 14px 24px}
   <div class="fade"></div>
 </section>
 
-<div class="cgrid" id="cgrid"></div>
 
 <main class="wrap">
   <div class="box" id="dealBox" style="display:none"><div class="boxh"><h2>🔥 Today's Deals</h2><button class="lnk" onclick="setF({deal:true});scrollShop()">See all deals</button></div><div class="hs"><button class="nb l" data-d="-1">‹</button><div class="rowx" id="dealRow"></div><button class="nb r" data-d="1">›</button></div></div>
-  <div id="rows"></div>
+
+  <div class="box adbox" id="adBox" style="display:none"><div class="adhead"><b>⚡ আমাদের সেরা অফার</b><span>Sponsored</span></div><div class="adgrid" id="adStage"></div></div>
 
   <div class="box"><div class="feat" id="feat"></div></div>
 
@@ -377,6 +377,19 @@ function markNav(){let k='home';
 
 /* ---------- hero slider ---------- */
 let sTimer=null,sIdx=0,sList=[];
+let adPool=[],adOff=0,adT=null;
+function renderAds(){
+  const box=$('#adBox'); adPool=store.products.filter(p=>inStock(p)).sort((a,b)=>disc(b)-disc(a));
+  if(!adPool.length){box.style.display='none';clearInterval(adT);return}
+  box.style.display='';adOff=0;showAds();clearInterval(adT);
+  if(adPool.length>4)adT=setInterval(()=>{adOff=(adOff+4)%adPool.length;showAds()},4000);
+}
+function showAds(){
+  const st=$('#adStage'),items=[];
+  for(let k=0;k<Math.min(4,adPool.length);k++)items.push(adPool[(adOff+k)%adPool.length]);
+  st.style.opacity=0;
+  setTimeout(()=>{st.innerHTML=items.map(mini).join('');st.style.opacity=1},300);
+}
 function renderSlides(){
   const b=store.banners;sList=(b.slides||[]).filter(Boolean);if(!sList.length&&b.bannerImg)sList=[b.bannerImg];
   clearInterval(sTimer);const d=$('#dots');
@@ -397,13 +410,9 @@ $('#hero').addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-
 
 /* ---------- home blocks ---------- */
 function renderHome(){
-  const lc=liveCats().slice(0,8);
-  $('#cgrid').innerHTML=lc.map(c=>{const ps=store.products.filter(p=>p.category===c.name&&inStock(p)).slice(0,4);    return `<div class="cc"><h3>${esc(c.icon)} ${esc(c.name)}</h3><div class="mos">${ps.map(p=>`<div data-open="${esc(p.id)}"><div class="im">${imgTag(p)}</div><span>${esc(p.title)}</span></div>`).join('')}</div><button class="lnk" data-cat="${esc(c.name)}">See all ${esc(c.name)}</button></div>`}).join('');
   const deals=store.products.filter(p=>disc(p)>0&&inStock(p)).sort((a,b)=>disc(b)-disc(a)).slice(0,14);
   $('#dealBox').style.display=deals.length?'':'none';
   $('#dealRow').innerHTML=deals.map(mini).join('');
-  const rc=liveCats().filter(c=>c.n>=3).slice(0,4);
-  $('#rows').innerHTML=rc.map(c=>{const ps=store.products.filter(p=>p.category===c.name&&inStock(p)).slice(0,14);return ps.length<3?'':`<div class="box"><div class="boxh"><h2>${esc(c.icon)} Best in ${esc(c.name)}</h2><button class="lnk" data-cat="${esc(c.name)}">See all</button></div><div class="hs"><button class="nb l" data-d="-1">‹</button><div class="rowx">${ps.map(mini).join('')}</div><button class="nb r" data-d="1">›</button></div></div>`}).join('');
 }
 function mini(p){const d=disc(p);return `<div class="mini" data-open="${esc(p.id)}"><div class="im">${d?`<span class="dl">-${d}%</span>`:''}${imgTag(p)}</div><div class="t">${esc(p.title)}</div><div class="p">${money(p.salePrice)}${d?`<small>${money(p.regPrice)}</small>`:''}</div></div>`}
 document.addEventListener('click',e=>{
@@ -602,7 +611,7 @@ function updateCounts(){
 
 /* ---------- boot ---------- */
 function clean(){const ids=new Set(store.products.map(p=>p.id));cart=cart.filter(c=>ids.has(c.id));wish=wish.filter(i=>ids.has(i));cmp=cmp.filter(i=>ids.has(i))}
-function boot(){applyStatic();clean();renderHome();syncCtl();renderShop();
+function boot(){applyStatic();clean();renderHome();renderAds();syncCtl();renderShop();
   const m=location.hash.match(/^#p=(.+)$/);if(m){const id=decodeURIComponent(m[1]);if(P(id))openDetails(id)}}
 document.addEventListener('keydown',e=>{
   if($('#lb').classList.contains('open')){if(e.key==='Escape')closeLb();if(e.key==='ArrowRight')lbGo(1);if(e.key==='ArrowLeft')lbGo(-1);return}
