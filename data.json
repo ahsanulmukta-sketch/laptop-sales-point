@@ -58,7 +58,8 @@
       "title": "Dell Inspiron 13 2in1 Processor Core i5 5th gen, RAM 8GB DDR3L, SSD 256GB, 13.3 inch touch Display",
       "image": "",
       "desc": "Intel Core i5-5200U 5th Generation • 8GB DDR3L 1600MHz • 256GB SATA SSD • 13.3 inch FHD Touch Display",
-      "specs": "Processor: Intel Core i5-5200U 5th Generation\nRAM: 8GB DDR3L 1600MHz\nStorage: 256GB SATA SSD\nDisplay: 13.3 inch FHD Touch Display"
+      "specs": "Processor: Intel Core i5-5200U 5th Generation\nRAM: 8GB DDR3L 1600MHz\nStorage: 256GB SATA SSD\nDisplay: 13.3 inch FHD Touch Display",
+      "images": []
     },
     {
       "title": "Dell Inspiron 15 3000 core i3 11thgen ram 8gb nvme ssd 256gb,hdd1tb",
@@ -71,7 +72,8 @@
       "specs": "Processor: Intel Core i3-1115G4 11th Generation\nRAM: 8GB DDR4 2666MHz\nStorage: 256GB M.2 PCIe NVMe SSD + 1TB HDD\nDisplay: 15.6 inch FHD Display",
       "image": "",
       "stock": "in",
-      "id": "p030"
+      "id": "p030",
+      "images": []
     },
     {
       "title": "Dell Latitude 5300 Core i5 8th Gen 8GB RAM Laptop",
@@ -84,7 +86,8 @@
       "specs": "Processor: Intel Core i5-8265U 8th Generation\nRAM: 8GB DDR4 2400MHz\nStorage: 256GB M.2 PCIe NVMe SSD\nDisplay: 13.3 inch FHD Display",
       "image": "",
       "stock": "in",
-      "id": "p032"
+      "id": "p032",
+      "images": []
     },
     {
       "title": "Dell Latitude 5410, Core i5 10th Gen 8/256",
@@ -97,7 +100,8 @@
       "specs": "Processor: Intel Core i5-10210U 10th Generation\nRAM: 8GB DDR4 2666MHz\nStorage: 256GB M.2 PCIe NVMe SSD\nDisplay: 14 inch FHD Display",
       "image": "",
       "stock": "in",
-      "id": "p033"
+      "id": "p033",
+      "images": []
     },
     {
       "title": "Dell Latitude 5420 Core i5 11th Gen 8/256",
@@ -110,20 +114,27 @@
       "specs": "Processor: Intel Core i5-1135G7 11th Gen Generation\nRAM: 8GB DDR4 2666MHz\nStorage: 256GB M.2 PCIe Nvme\nDisplay: 14 inch FHD Display",
       "image": "",
       "stock": "in",
-      "id": "p034"
+      "id": "p034",
+      "images": []
     },
     {
-      "title": "HP 15s-eq2555AU Ryzen 5 5500U 15.6\" FHD Laptop",
+      "id": "p044",
       "category": "Laptop ",
       "brand": "HP",
       "condition": "Open-Box",
-      "salePrice": 35000,
-      "regPrice": 0,
-      "desc": "AMD Ryzen 5 5500U • 8GB DDR4 2666MHz • 512GB M.2 PCIe NVMe SSD • 15.6 inch FHD Display",
-      "specs": "Processor: AMD Ryzen 5 5500U\nRAM: 8GB DDR4 2666MHz\nStorage: 512GB M.2 PCIe NVMe SSD\nDisplay: 15.6 inch FHD Display",
-      "image": "",
       "stock": "in",
-      "id": "p044"
+      "regPrice": 0,
+      "salePrice": 35000,
+      "title": "AMD Ryzen 5 5500U (6-Core) • 8GB DDR4 2666MHz • 512GB M.2 PCIe NVMe SSD • 15.6\" FHD Display",
+      "images": [
+        "img/p_mxn4ko4h0cj4.jpg",
+        "img/p_mxn4ko86p0kv.jpg",
+        "img/p_mxn4kobjqh5k.jpg",
+        "img/p_mxn4koesekgt.jpg"
+      ],
+      "image": "img/p_mxn4ko4h0cj4.jpg",
+      "desc": "AMD Ryzen 5 5500U (6-Core) • 8GB DDR4 2666MHz • 512GB M.2 PCIe NVMe SSD • 15.6\" FHD Display",
+      "specs": "Full Specification & Overview\n\n• Condition: Used / Pre-owned (Fully tested & verified)\n• Processor: AMD Ryzen 5 5500U (6 Cores, 12 Threads, 2.1GHz base clock up to 4.0GHz max boost, 8MB L3 Cache) — reliable performance for office work, multitasking, browsing, and light editing\n• Memory (RAM): 8GB DDR4 2666MHz — smooth day-to-day multitasking with upgrade support on most models\n• Storage: 512GB M.2 PCIe NVMe SSD — fast boot times, quick file transfers, and plenty of room for documents and media\n• Display: 15.6-inch Full HD (1920 × 1080) Anti-Glare Display — sharp visuals and comfortable viewing on a spacious screen\n• Graphics: Integrated AMD Radeon Graphics — handles HD streaming, everyday graphics tasks, and casual games\n• Keyboard & Input: Full-size keyboard with numeric keypad and precision multi-touch trackpad\n• Camera & Audio: Built-in HD webcam with dual microphones and stereo speakers for clear online meetings and classes\n• Ports & Connectivity: Wi-Fi, Bluetooth, USB Type-C, USB Type-A ports, HDMI output, and a 3.5mm headphone/mic combo jack\n• Battery & Power: Long-lasting Li-ion battery backup with compatible AC power adapter included"
     },
     {
       "title": "HP Chromebook 11 G5 EE Celeron N3060 1.60GHz 4GB RAM 16GB SSD 11.6",
@@ -136,7 +147,8 @@
       "specs": "Processor: Intel Celeron N3060 (1.60GHz)\nRAM: 4GB LPDDR3 1600MHz\nStorage: 20GB eMMC\nDisplay: 11.6 inch HD Display",
       "image": "",
       "stock": "in",
-      "id": "p045"
+      "id": "p045",
+      "images": []
     },
     {
       "title": "HP EliteBook 1040 G7 Core i5 10th Gen 16GB RAM, SSD 256GB, X360 14\" Touch Used",
@@ -149,7 +161,8 @@
       "specs": "Processor: Intel Core i5 10th Genaration\nRAM: 16GB RAM\nStorage: 256GB Nvme\nDisplay: X360 14\" Touch\nCharger: Original Cgarger\nPower cable: Power cable\nIncluded: laptop Bag",
       "image": "",
       "stock": "in",
-      "id": "p046"
+      "id": "p046",
+      "images": []
     },
     {
       "id": "p047",
@@ -160,6 +173,13 @@
       "regPrice": 39000,
       "salePrice": 37900,
       "title": "HP Elitebook 840 G7 Intel Core i5-1065G7 10th Gen RAM 8GB, SSD 256GB",
+      "images": [
+        "img/p_mxn1lbx0r5v4.jpg",
+        "img/p_mxn415dnr5oq.jpg",
+        "img/p_mxn415hs8ar3.jpg",
+        "img/p_mxn415lo2tzt.jpg",
+        "img/p_mxn415pq3n76.jpg"
+      ],
       "image": "img/p_mxn1lbx0r5v4.jpg",
       "desc": "HP EliteBook 840 G7 | Intel Core i5 10th Gen | 8GB RAM | 256GB SSD | 14\" FHD | Backlit KB",
       "specs": "HP EliteBook 840 G7 Intel Core i5 10th Gen 8GB RAM 256GB SSD\nItem:\tUsed Laptop\nModel:\t840 G7\nBrand:\tHP\nCondition:\tUsed\nLaptop Type:\tStandard\nProcessor Type:\tIntel Core i5-1065G7 10th Gen\nProcessor Speed:\tUp to 4.20GHz (6MB Cache)\nChipset:\tIntel SoC (System on Chip)\nScreen Size:\t14\" FHD (1920×1080) IPS, Anti-Glare LED, 250 nits\nRAM:\t8GB DDR4 at (2666MHz)\nHard Disk:\t256GB PCIe® NVMe\nDisk Type:\tSSD\nGraphics Card:\tIntel UHD Graphics\nAudio/Speaker:\tBang & Olufsen, Dual Stereo Speakers\nNetworking:\tIntel Wi-Fi 6 AX201, Bluetooth 5.0\nWebcam:\t720p HD\nCard Reader:\tSmart Card Reader\nBattery:\t3-cell, 53 Wh Li-ion\nKeyboard:\tSpill-resistant, Backlit\nSoftware:\tWindows 11 Pro\nPorts:\t2× USB 3.1 Type-C (Thunderbolt/DP), 2× USB-A 3.1 Gen 1 (1× charging), 1× HDMI 1.4, 1× 3.5mm Audio Combo, 1× Smart Card Reader (Opt.), 1× Nano SIM Slot (Opt.), 1× AC Power Input\nDimensions (W x D x H):\t32.36 x 21.47 x 1.79cm\nProduct Weight (Kg):\t1.33kg\nSeries:\tHP EliteBook",
@@ -174,6 +194,13 @@
       "regPrice": 44900,
       "salePrice": 43900,
       "title": "HP EliteBook 840 G8 Intel Core i5 11th Gen 8GB RAM 256GB SSD",
+      "images": [
+        "img/p_mxmza88s15xr.jpg",
+        "img/p_mxn425t08lht.jpg",
+        "img/p_mxn425x0jvli.jpg",
+        "img/p_mxn42611sclo.jpg",
+        "img/p_mxn4264wg043.jpg"
+      ],
       "image": "img/p_mxmza88s15xr.jpg",
       "desc": "HP EliteBook 840 G8 | Intel Core i5 11th Gen | 8GB RAM | 256GB SSD | 14\" FHD | Backlit KB",
       "specs": "• Model: HP EliteBook 840 G8 (Used)\n• Processor: Intel Core i5 11th Gen (Up to 4.40GHz)\n• RAM: 8GB DDR4 (3200MHz)\n• Storage: 256GB PCIe NVMe SSD\n• Display: 14\" FHD (1920×1080) IPS Anti-Glare\n• Graphics: Intel Iris Xe Graphics\n• Features: Backlit Keyboard, Wi-Fi 6, Bluetooth 5.0, 720p HD Webcam\n• Battery & Weight: 3-Cell 53Wh | 1.4kg\n• OS: Windows 11 Pro",
@@ -190,7 +217,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p051"
+      "id": "p051",
+      "images": []
     },
     {
       "title": "HP Probook 440 G7 (Used) Core i5 10 Gen,RAM 8GB DDR4, SSD 256GB Nvme, 14\" FHD Display, Original Charger, Power Cable",
@@ -203,7 +231,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p052"
+      "id": "p052",
+      "images": []
     },
     {
       "title": "Microsoft Surface Go 3 (Intel Core i3-10100Y, 8GB RAM, 128GB SSD)",
@@ -216,33 +245,46 @@
       "specs": "Processor: Intel Core i3-10100Y 10th Generation\nRAM: 8GB LPDDR3 1866MHz\nStorage: 128GB PCIe NVMe SSD\nDisplay: 10.5 inch PixelSense Touch Display",
       "image": "",
       "stock": "in",
-      "id": "p061"
+      "id": "p061",
+      "images": []
     },
     {
-      "title": "Microsoft Surface Laptop 5, i5 12th gen, 16/256",
+      "id": "p062",
       "category": "Laptop ",
       "brand": "Microsoft",
       "condition": "Open-Box",
+      "stock": "in",
+      "regPrice": 0,
       "salePrice": 75000,
-      "regPrice": 0,
-      "desc": "Intel Core i5-1235U 12th Generation • 16GB LPDDR5x • 256GB M.2 PCIe NVMe SSD • 13.5 inch PixelSense Touch Display",
-      "specs": "Processor: Intel Core i5-1235U 12th Generation\nRAM: 16GB LPDDR5x\nStorage: 256GB M.2 PCIe NVMe SSD\nDisplay: 13.5 inch PixelSense Touch Display",
-      "image": "",
-      "stock": "in",
-      "id": "p062"
+      "title": "Microsoft Surface Laptop 5 (Core i5 12th Gen, 16GB RAM, 256GB SSD)",
+      "images": [
+        "img/p_mxn4nhynqcrb.jpg",
+        "img/p_mxn4ni27zkaj.jpg",
+        "img/p_mxn4ni5q7sre.jpg",
+        "img/p_mxn4ni90rgpq.jpg"
+      ],
+      "image": "img/p_mxn4nhynqcrb.jpg",
+      "desc": "Surface Laptop 5 • Intel Core i5 12th Gen • 16GB RAM • 256GB SSD • 13.5\" PixelSense Touch Display",
+      "specs": "ull Specification & Overview\n\n• Condition: Used / Pre-owned (Checked and ready to use)\n• Brand & Model: Surface Laptop 5\n• CPU: 12th Gen Intel Core i5-1235U or i5-1245U (10 cores, 12 threads, up to 4.40 GHz) — delivers fast speed for daily work, heavy browsing, and smooth multitasking\n• Memory: 16GB LPDDR5x RAM — handles many open tabs and office apps smoothly\n• Storage: 256GB removable NVMe SSD — quick boot times and fast file loading\n• Screen: 13.5-inch PixelSense Touch screen (2256 × 1504, 3:2 ratio) — crisp, bright visuals with 10-point touch support\n• Graphics: Integrated Intel Iris Xe — runs HD video, design tools, and light graphics cleanly\n• Camera & Sound: 720p HD camera with Windows Hello face unlock, dual mics, and Dolby Atmos speakers\n• Ports & Wireless: 1× Thunderbolt 4 (USB-C), 1× USB-A 3.1, headphone jack, Surface Connect, Wi-Fi 6, and Bluetooth 5.1\n• Build & Weight: Ultra-slim aluminum body weighing roughly 1.27 kg to 1.30 kg (around 2.8 lbs)\n• Battery & Power: Long-lasting battery rated up to 18 hours of typical use, paired with a Surface charger"
     },
     {
-      "title": "Microsoft Surface Laptop SE Intel Celeron N4120 8GB DDR4 RAM 128GB eMMC 11.6 Inch HD Display Glacier Laptop",
+      "id": "p063",
       "category": "Laptop ",
       "brand": "Microsoft",
       "condition": "Open-Box",
-      "salePrice": 21900,
-      "regPrice": 0,
-      "desc": "",
-      "specs": "",
-      "image": "",
       "stock": "in",
-      "id": "p063"
+      "regPrice": 0,
+      "salePrice": 21900,
+      "title": "Microsoft Surface Laptop SE (Intel Celeron N4120, 8GB RAM, 128GB eMMC)",
+      "images": [
+        "img/p_mxn4qktvecz0.jpg",
+        "img/p_mxn4qkwrx375.jpg",
+        "img/p_mxn4qkzwscfo.jpg",
+        "img/p_mxn4ql3209c6.jpg"
+      ],
+      "image": "img/p_mxn4qktvecz0.jpg",
+      "desc": "Microsoft Surface Laptop SE • Intel Celeron N4120 • 8GB DDR4 RAM • 128GB eMMC • 11.6\" HD Display",
+      "specs": "Full Specification & Overview\n\n• Condition: Used / Pre-owned (Fully tested & verified)\n• Brand & Model: Microsoft Surface Laptop SE\n• Processor: Intel Celeron N4120 (4 Cores, 4 Threads, 1.10 GHz base up to 2.60 GHz burst, 4MB cache) — steady everyday performance for online classes, web browsing, and MS Office tasks\n• Memory: 8GB DDR4 RAM — smooth multitasking across browser tabs and daily study or office apps\n• Storage: 128GB eMMC flash storage — quick startup and reliable space for documents, assignments, and media\n• Display: 11.6-inch HD TFT LCD Display (1366 × 768 resolution, 16:9 aspect ratio, non-touch) — compact and comfortable screen for reading and video calls\n• Graphics: Integrated Intel UHD Graphics 600 — handles HD video streaming and everyday graphics cleanly\n• Camera & Audio: 1MP 720p HD front-facing camera with single digital microphone and 2W stereo speakers\n• Ports & Connectivity: 1× USB-C (supports charging & display), 1× USB-A, 3.5mm headphone/mic jack, barrel DC charging port, Wi-Fi 5 (802.11ac), and Bluetooth 5.0\n• Build & Weight: Lightweight Glacier unpainted chassis weighing just 1.11 kg (2.45 lbs) — easy to carry anywhere\n• Battery & Power: Long-lasting battery rated up to 16 hours of typical usage, paired with compatible power adapter"
     },
     {
       "title": "Galaxy S23 Ultra",
@@ -255,7 +297,8 @@
       "specs": "RAM: 12GB\nStorage: 256GB\nMain Camera: 200+10+10+12MP\nFront Camera: 12MP\nDisplay: 6.8''1440x3088p\nBattery: Li-Ion 5000mAh",
       "image": "",
       "stock": "in",
-      "id": "p040"
+      "id": "p040",
+      "images": []
     },
     {
       "title": "Oppo K14x",
@@ -268,7 +311,8 @@
       "specs": "RAM: 6GB\nStorage: 128GB\nMain Camera: 50+2MP\nFront Camera: 8MP\nDisplay: 6.75''720x1570p\nBattery: Li-Ion 7000mAh",
       "image": "",
       "stock": "in",
-      "id": "p075"
+      "id": "p075",
+      "images": []
     },
     {
       "title": "POCO C81x RAM 3GB, ROM 64GB",
@@ -281,7 +325,8 @@
       "specs": "IMEI: 867735080899092",
       "image": "",
       "stock": "in",
-      "id": "p077"
+      "id": "p077",
+      "images": []
     },
     {
       "title": "Vivo Y31Pro RAM 8GB, ROM 128GB",
@@ -294,7 +339,8 @@
       "specs": "IMEI: 866692085951934",
       "image": "",
       "stock": "in",
-      "id": "p096"
+      "id": "p096",
+      "images": []
     },
     {
       "title": "Dell E1920H 19inch Monito (Used)",
@@ -307,7 +353,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p028"
+      "id": "p028",
+      "images": []
     },
     {
       "title": "LG 27GL850 UltraGear — 22\" QHD 144Hz Nano IPS Gaming Monitor (Used)",
@@ -320,7 +367,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p055"
+      "id": "p055",
+      "images": []
     },
     {
       "id": "p056",
@@ -333,7 +381,10 @@
       "title": "LG 24MP60G-B 24 Inch FHD HDMI, VGA, DP & Headphone IPS Borderless Gaming Monitor",
       "image": "img/p_mxn1p69ke3nd.jpg",
       "desc": "LG 24MP60G-B | 24\" FHD IPS | 75Hz | 1ms MBR | AMD FreeSync | HDMI, VGA, DP, Audio Out",
-      "specs": "LG 24MP60G-B Full Specification\nItem:\tMonitor\nModel:\t24MP60G-B\nBrand:\tLG\nCondition:\tNew\nMonitor Type:\tGaming / Standard (3-Side Virtually Borderless)\nScreen Size:\t24\" (23.8\" Viewable) FHD (1920×1080) IPS, Anti-Glare LED, 250 nits\nAspect Ratio:\t16:9\nRefresh Rate:\t75Hz\nResponse Time:\t1ms (MBR) / 5ms (GtG)\nContrast Ratio:\t1000:1 (Typ.)\nColor Gamut:\t72% NTSC (CIE1931), 16.7 Million Colors\nViewing Angle:\t178° (H) / 178° (V)\nSync Technology:\tAMD FreeSync™\nFeatures:\tBlack Stabilizer, Dynamic Action Sync, Crosshair, Flicker Safe, Reader Mode, OnScreen Control\nAudio/Speaker:\tNo Built-in Speaker\nPorts:\t1× HDMI 1.4, 1× DisplayPort 1.2, 1× D-Sub (VGA), 1× 3.5mm Headphone Out\nErgonomics:\tTilt Adjustment (-5° to 15°), VESA Wall Mount (75×75mm)\nPower Consumption:\t16W (Typ.), 18W (Max.), <0.3W (Sleep Mode)\nDimensions (W x D x H):\t538.48 × 210.82 × 414.02 mm (With Stand)\nProduct Weight (Kg):\t3.31kg (With Stand) / 2.7kg (Without Stand)\nSeries:\tLG UltraGear / IPS Gaming"
+      "specs": "LG 24MP60G-B Full Specification\nItem:\tMonitor\nModel:\t24MP60G-B\nBrand:\tLG\nCondition:\tNew\nMonitor Type:\tGaming / Standard (3-Side Virtually Borderless)\nScreen Size:\t24\" (23.8\" Viewable) FHD (1920×1080) IPS, Anti-Glare LED, 250 nits\nAspect Ratio:\t16:9\nRefresh Rate:\t75Hz\nResponse Time:\t1ms (MBR) / 5ms (GtG)\nContrast Ratio:\t1000:1 (Typ.)\nColor Gamut:\t72% NTSC (CIE1931), 16.7 Million Colors\nViewing Angle:\t178° (H) / 178° (V)\nSync Technology:\tAMD FreeSync™\nFeatures:\tBlack Stabilizer, Dynamic Action Sync, Crosshair, Flicker Safe, Reader Mode, OnScreen Control\nAudio/Speaker:\tNo Built-in Speaker\nPorts:\t1× HDMI 1.4, 1× DisplayPort 1.2, 1× D-Sub (VGA), 1× 3.5mm Headphone Out\nErgonomics:\tTilt Adjustment (-5° to 15°), VESA Wall Mount (75×75mm)\nPower Consumption:\t16W (Typ.), 18W (Max.), <0.3W (Sleep Mode)\nDimensions (W x D x H):\t538.48 × 210.82 × 414.02 mm (With Stand)\nProduct Weight (Kg):\t3.31kg (With Stand) / 2.7kg (Without Stand)\nSeries:\tLG UltraGear / IPS Gaming",
+      "images": [
+        "img/p_mxn1p69ke3nd.jpg"
+      ]
     },
     {
       "title": "ORICO Enclosure 2.5 inch Hard Drive Transparent chassis",
@@ -346,7 +397,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p076"
+      "id": "p076",
+      "images": []
     },
     {
       "title": "SSD M.2 SATA, Kioxia Corporation",
@@ -359,7 +411,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p082"
+      "id": "p082",
+      "images": []
     },
     {
       "title": "SSD Nvme Toshiba Memory Corporation (XG5 Series)",
@@ -372,7 +425,8 @@
       "specs": "Brand & Series: Toshiba Memory Corporation (XG5 Series)\nModel Number: KXG50ZNV256G\nHP Part Number: 934100-001\nCapacity: 256 GB\nForm Factor: M.2 2280 (22mm wide × 80mm long, single-sided)\nInterface & Protocol: PCIe Gen3 x4, NVMe 1.2.1\nNAND Flash Type: 64-layer 3D TLC (BiCS FLASH)\nSequential Read Speed: Up to 2,700 MB/s\nSequential Write Speed: Up to 1,050 MB/s\nPower Rating: DC +3.3V, 1.8A\nManufacture Date: December 19, 2017 (Made in Philippines)",
       "image": "",
       "stock": "in",
-      "id": "p083"
+      "id": "p083",
+      "images": []
     },
     {
       "title": "TwinMOS H2Ultra SSD 2.5'' SOLID STATE DRIVE 1TB",
@@ -385,7 +439,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p093"
+      "id": "p093",
+      "images": []
     },
     {
       "id": "p003",
@@ -398,7 +453,10 @@
       "title": "A4tech KRS-83",
       "image": "img/p_mxmk2hdqiel6.jpg",
       "desc": "",
-      "specs": "Keyboard: KRS-83\nKeycaps: A-Shape, Round Edge\nHotkeys: 12 FN Multimedia Hotkeys\nCharacter: Laser Engraving\nSplash Proof: Yes\nAdjustable Keyboard Legs: Yes\nRating: 5 V / 30 mA\nDimension: 449 × 150 × 23 mm\nWeight: 510 g\nCable Length: 150 cm\nHardware Connectivity: USB\nIlluminated: No\nSystem Requirements ：Windows XP / Vista / 7 / 8 / 8.1 / 10\nDimension Figure"
+      "specs": "Keyboard: KRS-83\nKeycaps: A-Shape, Round Edge\nHotkeys: 12 FN Multimedia Hotkeys\nCharacter: Laser Engraving\nSplash Proof: Yes\nAdjustable Keyboard Legs: Yes\nRating: 5 V / 30 mA\nDimension: 449 × 150 × 23 mm\nWeight: 510 g\nCable Length: 150 cm\nHardware Connectivity: USB\nIlluminated: No\nSystem Requirements ：Windows XP / Vista / 7 / 8 / 8.1 / 10\nDimension Figure",
+      "images": [
+        "img/p_mxmk2hdqiel6.jpg"
+      ]
     },
     {
       "title": "A4tech OP-330 USB Optical",
@@ -411,7 +469,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p004"
+      "id": "p004",
+      "images": []
     },
     {
       "title": "A4tech OP-620 USB Optical",
@@ -424,7 +483,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p005"
+      "id": "p005",
+      "images": []
     },
     {
       "title": "Aptech USB Mini Keyboard P-274",
@@ -437,7 +497,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p009"
+      "id": "p009",
+      "images": []
     },
     {
       "title": "HP Gaming Mouse X66",
@@ -450,7 +511,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p049"
+      "id": "p049",
+      "images": []
     },
     {
       "title": "MAXCON PRO GAMING KEYBOARD",
@@ -463,7 +525,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p058"
+      "id": "p058",
+      "images": []
     },
     {
       "title": "Mouse Pad Apple H3",
@@ -476,7 +539,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p065"
+      "id": "p065",
+      "images": []
     },
     {
       "title": "Mouse Pad Apple Normal L11",
@@ -489,7 +553,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p066"
+      "id": "p066",
+      "images": []
     },
     {
       "title": "Mouse Pad Big Size",
@@ -502,7 +567,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p067"
+      "id": "p067",
+      "images": []
     },
     {
       "title": "Mouse Pad Colour F3",
@@ -515,7 +581,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p068"
+      "id": "p068",
+      "images": []
     },
     {
       "title": "Mouse Pad G2",
@@ -528,7 +595,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p069"
+      "id": "p069",
+      "images": []
     },
     {
       "title": "Mouse Pad Medium Size",
@@ -541,7 +609,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p070"
+      "id": "p070",
+      "images": []
     },
     {
       "title": "Mouse Pad Q3",
@@ -554,7 +623,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p071"
+      "id": "p071",
+      "images": []
     },
     {
       "title": "RANZ LED Backlight Keyboard SPD-800",
@@ -567,7 +637,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p079"
+      "id": "p079",
+      "images": []
     },
     {
       "title": "Rapoo GK500 Backlit Mechanical Gaming Keyboard",
@@ -580,7 +651,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p080"
+      "id": "p080",
+      "images": []
     },
     {
       "title": "2 Port XPON ONU",
@@ -593,7 +665,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p001"
+      "id": "p001",
+      "images": []
     },
     {
       "title": "Beldo Route XP8421C",
@@ -606,7 +679,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p013"
+      "id": "p013",
+      "images": []
     },
     {
       "title": "Beldon Fiber Optic Patch Coard",
@@ -619,7 +693,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p014"
+      "id": "p014",
+      "images": []
     },
     {
       "title": "Beldon Fiber Optic Patch Cord",
@@ -632,7 +707,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p015"
+      "id": "p015",
+      "images": []
     },
     {
       "title": "Beldon PLC Splitter 1*2",
@@ -645,7 +721,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p016"
+      "id": "p016",
+      "images": []
     },
     {
       "title": "Beldon PLC Splitter 1*4",
@@ -658,7 +735,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p017"
+      "id": "p017",
+      "images": []
     },
     {
       "title": "Beldon PLC Splitter 1*8",
@@ -671,7 +749,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p018"
+      "id": "p018",
+      "images": []
     },
     {
       "title": "Beldon PLC Splitter 80:20",
@@ -684,7 +763,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p019"
+      "id": "p019",
+      "images": []
     },
     {
       "title": "beldon Xpon Onue",
@@ -697,7 +777,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p020"
+      "id": "p020",
+      "images": []
     },
     {
       "title": "Cat6 UTP Cable 24A",
@@ -710,7 +791,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p023"
+      "id": "p023",
+      "images": []
     },
     {
       "title": "Cudy WR300",
@@ -723,7 +805,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p025"
+      "id": "p025",
+      "images": []
     },
     {
       "title": "DBC 1GE XPON ONU",
@@ -736,7 +819,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p026"
+      "id": "p026",
+      "images": []
     },
     {
       "title": "Ethernet sort cable",
@@ -749,7 +833,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p037"
+      "id": "p037",
+      "images": []
     },
     {
       "title": "FPS-1 HEAT-SHRINK SPLICE PROTECTOR FOR O.F",
@@ -762,7 +847,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p039"
+      "id": "p039",
+      "images": []
     },
     {
       "title": "Mercusys MW330SP",
@@ -775,7 +861,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p060"
+      "id": "p060",
+      "images": []
     },
     {
       "title": "Netis W4",
@@ -788,7 +875,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p072"
+      "id": "p072",
+      "images": []
     },
     {
       "title": "Netis WF2419E",
@@ -801,7 +889,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p073"
+      "id": "p073",
+      "images": []
     },
     {
       "title": "Nonap 300 WiFi + BT Adapter 2 in 1",
@@ -814,7 +903,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p074"
+      "id": "p074",
+      "images": []
     },
     {
       "title": "RJ 45 Connector optilink",
@@ -827,7 +917,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p081"
+      "id": "p081",
+      "images": []
     },
     {
       "title": "Syrotech Router SY 1200 AC",
@@ -840,7 +931,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p086"
+      "id": "p086",
+      "images": []
     },
     {
       "title": "TBS XPONE ONU",
@@ -853,7 +945,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p087"
+      "id": "p087",
+      "images": []
     },
     {
       "title": "Tenda AC3 Router",
@@ -866,7 +959,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p088"
+      "id": "p088",
+      "images": []
     },
     {
       "title": "Tenda Wifi6",
@@ -879,7 +973,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p089"
+      "id": "p089",
+      "images": []
     },
     {
       "title": "TG BOX 4port",
@@ -892,7 +987,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p091"
+      "id": "p091",
+      "images": []
     },
     {
       "title": "TG BOX MINI",
@@ -905,7 +1001,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p092"
+      "id": "p092",
+      "images": []
     },
     {
       "title": "Vsol V2801SG XPON (G/Epon) Single Port ONU",
@@ -918,7 +1015,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p097"
+      "id": "p097",
+      "images": []
     },
     {
       "title": "AIRMARS CC 705 DATA CABLE C to C",
@@ -931,7 +1029,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p006"
+      "id": "p006",
+      "images": []
     },
     {
       "title": "ATOM 100W CABLE USB to C",
@@ -944,7 +1043,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p011"
+      "id": "p011",
+      "images": []
     },
     {
       "title": "Baseus GaN5 Pro Fast Charger 2C+U 65W CN Adapter",
@@ -957,7 +1057,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p012"
+      "id": "p012",
+      "images": []
     },
     {
       "title": "Blue Pin Original Charger 45W",
@@ -970,7 +1071,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p021"
+      "id": "p021",
+      "images": []
     },
     {
       "title": "CABLE POWER CABLE NON-BRAND 1.5 METER FOR PRINTER",
@@ -983,7 +1085,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p022"
+      "id": "p022",
+      "images": []
     },
     {
       "title": "Dell 65w mota pin Oiginal Charger",
@@ -996,7 +1099,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p027"
+      "id": "p027",
+      "images": []
     },
     {
       "title": "Dell laptop Charger 65 C type",
@@ -1009,7 +1113,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p031"
+      "id": "p031",
+      "images": []
     },
     {
       "title": "FONENG FAST DATA CABLE",
@@ -1022,7 +1127,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p038"
+      "id": "p038",
+      "images": []
     },
     {
       "title": "HOCO X88 B Type CABLE",
@@ -1035,7 +1141,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p043"
+      "id": "p043",
+      "images": []
     },
     {
       "title": "HP laptop Charger C Type 65W Original",
@@ -1048,7 +1155,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p050"
+      "id": "p050",
+      "images": []
     },
     {
       "title": "Laptop Power Cable 3pin",
@@ -1061,7 +1169,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p054"
+      "id": "p054",
+      "images": []
     },
     {
       "title": "LS power H Bluepin Charger 65w",
@@ -1074,7 +1183,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p057"
+      "id": "p057",
+      "images": []
     },
     {
       "title": "Mini DC UPS WGP OPTIMA 103E",
@@ -1087,7 +1197,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p064"
+      "id": "p064",
+      "images": []
     },
     {
       "title": "POWER ADAPTER 12V1A",
@@ -1100,7 +1211,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p078"
+      "id": "p078",
+      "images": []
     },
     {
       "title": "Surface Laptop Charger 44W",
@@ -1113,7 +1225,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p084"
+      "id": "p084",
+      "images": []
     },
     {
       "title": "Surface Laptop Charger 65W",
@@ -1126,7 +1239,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p085"
+      "id": "p085",
+      "images": []
     },
     {
       "title": "VALDUS 3A 1M Charging DATA Cable",
@@ -1139,7 +1253,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p095"
+      "id": "p095",
+      "images": []
     },
     {
       "title": "4PORT 3.0 USB HUB 303",
@@ -1152,7 +1267,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p002"
+      "id": "p002",
+      "images": []
     },
     {
       "title": "AIRMARS Ultra Alkaline AAAx2 LR03 1.5V Battery",
@@ -1165,7 +1281,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p007"
+      "id": "p007",
+      "images": []
     },
     {
       "title": "AIRMARS Ultra Alkaline AAx2 LR6 1.5V Battery",
@@ -1178,7 +1295,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p008"
+      "id": "p008",
+      "images": []
     },
     {
       "title": "Aptech W61 PRO MAX",
@@ -1191,7 +1309,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p010"
+      "id": "p010",
+      "images": []
     },
     {
       "title": "CLEANING KIT NON Brand 60ML",
@@ -1204,7 +1323,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p024"
+      "id": "p024",
+      "images": []
     },
     {
       "title": "DT- LINK 4 PORT HUB DT-608 USB 3.0",
@@ -1217,7 +1337,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p035"
+      "id": "p035",
+      "images": []
     },
     {
       "title": "DT-Link 4 port HUB",
@@ -1230,7 +1351,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p036"
+      "id": "p036",
+      "images": []
     },
     {
       "title": "Game vally CP72",
@@ -1243,7 +1365,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p041"
+      "id": "p041",
+      "images": []
     },
     {
       "title": "Handboss Universal Foam Cleaning Agent 650ml",
@@ -1256,7 +1379,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p042"
+      "id": "p042",
+      "images": []
     },
     {
       "title": "HP V3100",
@@ -1269,7 +1393,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p053"
+      "id": "p053",
+      "images": []
     },
     {
       "title": "Maxell Lihium Battery BOIS Battery",
@@ -1282,7 +1407,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p059"
+      "id": "p059",
+      "images": []
     },
     {
       "title": "TESA PVC TAPE",
@@ -1295,7 +1421,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p090"
+      "id": "p090",
+      "images": []
     },
     {
       "title": "TX 100 Pro TV 4k UHD 16GB RAM, 256GB SSD",
@@ -1308,7 +1435,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p094"
+      "id": "p094",
+      "images": []
     },
     {
       "title": "WiWu Microphone MIC3990",
@@ -1321,7 +1449,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p098"
+      "id": "p098",
+      "images": []
     }
   ],
   "features": [
