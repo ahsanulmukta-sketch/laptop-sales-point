@@ -198,6 +198,7 @@ footer{background:var(--nav2);color:#ddd;padding:38px 14px 24px}
   .cgrid{margin-top:-20px}.fade{height:60px}.dots{bottom:22px}
 }
 @media(max-width:700px){.bbar{display:grid}body{padding-bottom:58px}.cgrid{gap:10px}.cc{min-height:0;padding:12px}.cc h3{font-size:16px}.mos .im{height:70px}.dg{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr);gap:8px}.grid.list .pc{flex-direction:column}.grid.list .pimg{width:100%}.pimg img{height:140px}.pp .a{font-size:20px}.fwa{bottom:70px}.mini{flex-basis:150px}.box{padding:14px 12px}}
+.devb{display:inline-flex;gap:6px;margin-right:6px;vertical-align:middle}.devb button{background:#fff;border:1px solid var(--line);border-radius:20px;padding:5px 12px;font-size:13px;cursor:pointer;color:var(--text)}.devb button.on{background:var(--nav2);color:#fff;border-color:var(--nav2)}
 </style>
 </head>
 <body>
@@ -240,7 +241,7 @@ footer{background:var(--nav2);color:#ddd;padding:38px 14px 24px}
     <aside class="side" id="side"></aside>
     <div>
       <div class="rh"><div><button class="btn b-w fb" onclick="document.getElementById('side').classList.toggle('open')">☰ Filters</button> <b id="resTxt"></b></div>
-        <div><select id="fSort"><option value="feat">Sort by: Featured</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option><option value="disc">Biggest discount</option></select> <button class="btn b-w" id="vToggle" style="padding:5px 12px">☰ List</button></div></div>
+        <div class="devb"><button data-dev="Desktop">🖥 Desktop</button><button data-dev="Mobile">📱 Mobile</button></div> <select id="fSort"><option value="feat">Sort by: Featured</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option><option value="disc">Biggest discount</option></select> <button class="btn b-w" id="vToggle" style="padding:5px 12px">☰ List</button></div></div>
       <div class="grid" id="grid"></div>
       <div class="pg" id="pager"></div>
     </div>
@@ -294,7 +295,7 @@ const DEFCATS=[{name:'Laptop',icon:'💻'},{name:'Desktop',icon:'🖥'},{name:'M
 const money=n=>'৳'+(Number(n)||0).toLocaleString('en-US');
 let store=JSON.parse($('#storeData').textContent);
 let cart=LS.get('lsp_cart_v2',[]),wish=LS.get('lsp_wish_v2',[]),cmp=LS.get('lsp_cmp_v2',[]);
-const F0={cat:'',brands:[],cond:'',q:'',min:'',max:'',stock:false,sort:'feat',wish:false,deal:false};
+const F0={dev:'',cat:'',brands:[],cond:'',q:'',min:'',max:'',stock:false,sort:'feat',wish:false,deal:false};
 let F=Object.assign({},F0,{brands:[]}),page=1,view='grid',brandMore=false;const PER=24;
 const P=id=>store.products.find(p=>p.id===id);
 function allCats(){let c=(store.categories&&store.categories.length)?store.categories.slice():DEFCATS.slice();store.products.forEach(p=>{if(p.category&&!c.some(x=>x.name===p.category))c.push({name:p.category,icon:'📦'})});return c}
@@ -414,7 +415,7 @@ document.addEventListener('click',e=>{
 /* ---------- filters / listing ---------- */
 function setF(o){Object.assign(F,o);page=1;syncCtl();renderShop()}
 function resetFilters(){F=Object.assign({},F0,{brands:[]});$('#q').value='';$('#sCat').value='';page=1;syncCtl();renderShop()}
-function syncCtl(){$('#fSort').value=F.sort;if($('#q').value!==F.q)$('#q').value=F.q;$('#sCat').value=F.cat||''}
+function syncCtl(){if(typeof syncDev==='function')syncDev();$('#fSort').value=F.sort;if($('#q').value!==F.q)$('#q').value=F.q;$('#sCat').value=F.cat||''}
 function goHome(){resetFilters();scrollTo({top:0})}
 function scrollShop(){$('#shop').scrollIntoView()}
 function toggleWishView(){F.wish=!F.wish;if(F.wish){F.cat='';F.brands=[];F.cond='';F.deal=false}page=1;syncCtl();renderShop();scrollShop();if(F.wish&&!wish.length)toast('Wishlist ফাঁকা — কার্ডের ♡ চাপুন')}
@@ -423,6 +424,7 @@ function baseList(skipBrand){
   return store.products.filter(p=>{
     if(F.wish&&!wish.includes(p.id))return false;
     if(F.deal&&!(disc(p)>0))return false;
+    if(F.dev&&p.category!==F.dev)return false;
     if(F.cat&&p.category!==F.cat)return false;
     if(!skipBrand&&F.brands.length&&!F.brands.includes(p.brand))return false;
     if(F.cond==='New'&&p.condition!=='New')return false;
@@ -483,6 +485,8 @@ function renderShop(){
 $('#pager').onclick=e=>{const b=e.target.closest('button[data-p]');if(b&&!b.disabled){page=+b.dataset.p;renderShop();scrollShop()}};
 $('#vToggle').onclick=()=>{view=view==='grid'?'list':'grid';$('#vToggle').textContent=view==='grid'?'☰ List':'▦ Grid';renderShop()};
 $('#fSort').onchange=e=>setF({sort:e.target.value});
+function syncDev(){document.querySelectorAll('.devb button').forEach(b=>b.classList.toggle('on',b.dataset.dev===F.dev))}
+document.querySelector('.devb').addEventListener('click',e=>{const b=e.target.closest('button[data-dev]');if(!b)return;const v=b.dataset.dev;setF({dev:F.dev===v?'':v});syncDev()});
 $('#grid').addEventListener('click',e=>{
   const t=e.target.closest('[data-a]');if(!t)return;const card=t.closest('.pc');const id=card.dataset.id,p=P(id);if(!p)return;
   const a=t.dataset.a;
