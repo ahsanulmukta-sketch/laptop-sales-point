@@ -386,17 +386,17 @@
       "id": "p093"
     },
     {
-      "title": "A4tech KRS-83",
+      "id": "p003",
       "category": "Keyboard & Mouse",
       "brand": "A4Tech",
       "condition": "New",
-      "salePrice": 750,
-      "regPrice": 0,
-      "desc": "",
-      "specs": "",
-      "image": "",
       "stock": "in",
-      "id": "p003"
+      "regPrice": 999,
+      "salePrice": 850,
+      "title": "A4tech KRS-83",
+      "image": "img/p_mxmk2hdqiel6.jpg",
+      "desc": "",
+      "specs": "Keyboard: KRS-83\nKeycaps: A-Shape, Round Edge\nHotkeys: 12 FN Multimedia Hotkeys\nCharacter: Laser Engraving\nSplash Proof: Yes\nAdjustable Keyboard Legs: Yes\nRating: 5 V / 30 mA\nDimension: 449 × 150 × 23 mm\nWeight: 510 g\nCable Length: 150 cm\nHardware Connectivity: USB\nIlluminated: No\nSystem Requirements ：Windows XP / Vista / 7 / 8 / 8.1 / 10\nDimension Figure"
     },
     {
       "title": "A4tech OP-330 USB Optical",
