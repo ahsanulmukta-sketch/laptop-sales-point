@@ -77,7 +77,7 @@
 <body>
 
 <header>
-  <h1>⚙ LSP Admin Panel<small>ল্যাপটপ সেলস পয়েন্ট — অ্যাডমিন প্যানেল • সংস্করণ ৩ (একাধিক ছবি সহ)</small></h1>
+  <h1>⚙ LSP Admin Panel<small>ল্যাপটপ সেলস পয়েন্ট — অ্যাডমিন প্যানেল • সংস্করণ ৪ (ছবি + ভিডিও)</small></h1>
   <div class="hbtns">
     <span id="connBadge" class="badge">সংযুক্ত নয়</span>
     <span id="dirtyBadge" class="badge warn" style="display:none">● সেভ করা হয়নি</span>
@@ -91,6 +91,7 @@
   <button class="tab" data-tab="tSlides">🖼 স্লাইড</button>
   <button class="tab" data-tab="tOffers">🎁 অফার ও লেখা</button>
   <button class="tab" data-tab="tInfo">🏬 শাখা ও তথ্য</button>
+  <button class="tab" data-tab="tVideos">🎬 ভিডিও</button>
   <button class="tab" data-tab="tSettings">🏪 দোকানের সেটিংস</button>
   <button class="tab" data-tab="tConnect">🔗 GitHub সংযোগ</button>
 </div>
@@ -103,7 +104,7 @@
     <div class="toolbar">
       <input id="pSearch" placeholder="পণ্য খুঁজুন..." />
       <select id="pFilter"><option value="">সব ক্যাটাগরি</option></select>
-      <select id="pImgF"><option value="">ছবি: সব পণ্য</option><option value="low">ছবি ৫টির কম</option><option value="ok">ছবি ৫টি বা বেশি</option></select>
+      <select id="pImgF"><option value="">ছবি: সব পণ্য</option><option value="low">ছবি ৬টির কম</option><option value="ok">ছবি ৬টি বা বেশি</option></select>
       <button class="btn primary" onclick="openProduct(null)">＋ নতুন পণ্য</button>
       <button class="btn" onclick="openImport()">📥 তালিকা ইমপোর্ট</button>
     </div>
@@ -159,6 +160,16 @@
     <div id="lFeatures" style="margin-top:12px"></div>
     <div style="display:flex;justify-content:space-between;align-items:center;margin-top:22px"><h2 style="margin:0">FAQ (প্রশ্ন-উত্তর)</h2><button class="btn primary" onclick="addItem('faq')">＋ প্রশ্ন যোগ</button></div>
     <div id="lFaq" style="margin-top:12px"></div>
+  </section>
+
+  <!-- VIDEOS -->
+  <section id="tVideos" class="pane">
+    <h2>🎬 YouTube ভিডিও</h2>
+    <p class="hint">আপনার YouTube ভিডিও সাইটের হোম পেজে "আমাদের ভিডিও" অংশে দেখাবে। ভিডিও YouTube-এ আপলোড করুন, তারপর ভিডিওর লিংক (ব্রাউজারের ঠিকানা বা Share বাটনের লিংক) এখানে পেস্ট করুন। ভিডিও সাইটের ভেতরেই চলবে, কাস্টমারকে YouTube-এ যেতে হবে না। কোনো পণ্যের নিজস্ব ভিডিও দিতে চাইলে সেই পণ্যের এডিটে "YouTube ভিডিও লিংক" ঘরে দিন।</p>
+    <label>আপনার YouTube চ্যানেলের লিংক (ঐচ্ছিক, "চ্যানেলে যান" বাটন দেখাবে)</label>
+    <input data-s="youtubeUrl" placeholder="https://www.youtube.com/@আপনার-চ্যানেল" />
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-top:22px"><h2 style="margin:0">হোম পেজের ভিডিও</h2><button class="btn primary" onclick="addItem('videos')">＋ ভিডিও যোগ</button></div>
+    <div id="lVideos" style="margin-top:12px"></div>
   </section>
 
   <!-- SETTINGS -->
@@ -228,12 +239,13 @@
     <div><label>কন্ডিশন</label><select id="fCond"><option value="">— নির্দিষ্ট নয় —</option><option value="New">New (নতুন)</option><option value="Open-Box">Open-Box</option><option value="Pre-Owned">Pre-Owned (ব্যবহৃত)</option></select></div>
     <div><label>স্টক</label><select id="fStock"><option value="in">In Stock (আছে)</option><option value="out">Out of Stock (নেই)</option></select></div>
   </div>
+  <label>YouTube ভিডিও লিংক (ঐচ্ছিক — এই পণ্যের নিজস্ব ভিডিও)</label><input id="fVideo" placeholder="https://www.youtube.com/watch?v=..." />
   <label>অফার ব্যাজ (ঐচ্ছিক, যেমন: Hot Offer, New)</label><input id="fBadge" maxlength="20" />
   <label>সংক্ষিপ্ত বিবরণ</label><input id="fDesc" />
   <label>স্পেসিফিকেশন (প্রতি লাইনে একটি, <code>নাম: মান</code> ফরম্যাটে)</label>
   <textarea id="fSpecs" placeholder="Processor: Intel Core i5&#10;RAM: 8GB DDR4"></textarea>
   <label>পণ্যের ছবি <span id="gCount" class="badge"></span></label>
-  <p class="hint" style="margin:0 0 6px">প্রতিটি পণ্যে <b>কমপক্ষে ৫টি</b> ছবি দিন (সামনে, পেছনে, পাশ, খোলা অবস্থা, চার্জারসহ ইত্যাদি)। প্রথম ছবিটাই মূল ছবি (★), বাকিগুলো পণ্যের গ্যালারিতে দেখাবে। সর্বোচ্চ ১২টি।</p>
+  <p class="hint" style="margin:0 0 6px">প্রতিটি পণ্যে <b>কমপক্ষে ৬টি</b> ছবি দিন (সামনে, পেছনে, পাশ, খোলা অবস্থা, চার্জারসহ ইত্যাদি)। প্রথম ছবিটাই মূল ছবি (★), বাকিগুলো পণ্যের গ্যালারিতে দেখাবে। সর্বোচ্চ ১২টি।</p>
   <div class="toolbar" style="margin:0">
     <label class="btn primary" style="margin:0;cursor:pointer">＋ ছবি আপলোড (একসাথে অনেক)<input type="file" accept="image/*" multiple id="fFile" style="display:none" /></label>
     <input id="fImg" placeholder="অথবা ছবির URL পেস্ট করে Enter চাপুন" />
@@ -389,6 +401,8 @@ function normalize(d) {
   if (!Array.isArray(d.categories) || !d.categories.length) d.categories = DEFAULT_CATEGORIES.map(c => Object.assign({}, c));
   d.products.forEach(p => { if (p.category && !d.categories.some(c => c.name === p.category)) d.categories.push({ name: p.category, icon: '📦' }); });
   Object.assign(d.settings, { shopName: d.settings.shopName || 'Laptop Sales Point', tagline: d.settings.tagline || '', announce: d.settings.announce || '', hours: d.settings.hours || '', fbUrl: d.settings.fbUrl || '' });
+  d.videos = Array.isArray(d.videos) ? d.videos : [];
+  d.settings.youtubeUrl = d.settings.youtubeUrl || '';
   d.features = Array.isArray(d.features) ? d.features : [];
   d.branches = Array.isArray(d.branches) ? d.branches : [];
   d.faq = Array.isArray(d.faq) ? d.faq : [];
@@ -437,13 +451,13 @@ document.querySelectorAll('.tab').forEach(b => b.onclick = () => {
 function fillSelect(sel, arr, blank) { sel.innerHTML = (blank ? `<option value="">${blank}</option>` : '') + arr.map(v => `<option value="${esc(v)}">${esc(v)}</option>`).join(''); }
 function renderProducts() {
   const q = $('#pSearch').value.toLowerCase().trim(), f = $('#pFilter').value;
-  const list = S.products.filter(p => (!f || p.category === f) && (!$('#pImgF').value || ($('#pImgF').value === 'low' ? imgsOf(p).length < 5 : imgsOf(p).length >= 5)) && (!q || (p.title + ' ' + p.brand).toLowerCase().includes(q)));
+  const list = S.products.filter(p => (!f || p.category === f) && (!$('#pImgF').value || ($('#pImgF').value === 'low' ? imgsOf(p).length < 6 : imgsOf(p).length >= 6)) && (!q || (p.title + ' ' + p.brand).toLowerCase().includes(q)));
   $('#pCount').textContent = S.products.length + ' টি';
   $('#pList').innerHTML = list.length ? list.map(p => `
     <div class="pitem">
       <img src="${esc(imgSrc(imgsOf(p)[0] || ''))}" onerror="this.style.opacity=.3" />
       <div class="pinfo"><b>${esc(p.title)}</b>
-        <span>${esc(p.category)} • ${esc(p.brand)} • ${esc(p.condition || '')} ${p.badge ? '• 🏷 ' + esc(p.badge) : ''} • <span class="badge ${imgsOf(p).length < 5 ? 'low' : 'ok'}">📷 ${imgsOf(p).length}</span> • <b style="color:${p.stock === 'out' ? '#f87171' : '#4ade80'}">${p.stock === 'out' ? 'স্টক নেই' : 'স্টকে আছে'}</b></span><br>
+        <span>${esc(p.category)} • ${esc(p.brand)} • ${esc(p.condition || '')} ${p.badge ? '• 🏷 ' + esc(p.badge) : ''} • <span class="badge ${imgsOf(p).length < 6 ? 'low' : 'ok'}">📷 ${imgsOf(p).length}</span> • <b style="color:${p.stock === 'out' ? '#f87171' : '#4ade80'}">${p.stock === 'out' ? 'স্টক নেই' : 'স্টকে আছে'}</b></span><br>
         <span class="price">৳${Number(p.salePrice).toLocaleString()}</span> ${p.regPrice ? `<span style="text-decoration:line-through">৳${Number(p.regPrice).toLocaleString()}</span>` : ''}
       </div>
       <div class="pact">
@@ -470,7 +484,7 @@ let editId = null, formImgs = [];
 const MAX_IMG = 12;
 function showGallery() {
   const n = formImgs.length, c = $('#gCount');
-  c.textContent = n + ' টি ছবি' + (n < 5 ? ' (আরও ' + (5 - n) + 'টি দিন)' : ' ✔'); c.className = 'badge ' + (n < 5 ? 'low' : 'ok');
+  c.textContent = n + ' টি ছবি' + (n < 6 ? ' (আরও ' + (6 - n) + 'টি দিন)' : ' ✔'); c.className = 'badge ' + (n < 6 ? 'low' : 'ok');
   $('#gGrid').innerHTML = formImgs.map((u, i) => `<div class="gi">${i === 0 ? '<span class="star">★ মূল</span>' : ''}<img src="${esc(imgSrc(u))}" onerror="this.style.opacity=.3" />
     <div class="bar"><button data-g="main" data-i="${i}" title="মূল ছবি করুন">★</button><button data-g="l" data-i="${i}">←</button><button data-g="r" data-i="${i}">→</button><button class="d" data-g="del" data-i="${i}">✕</button></div></div>`).join('');
 }
@@ -494,7 +508,7 @@ function openProduct(id) {
   $('#pmTitle').textContent = id ? 'পণ্য এডিট' : 'নতুন পণ্য';
   $('#fCat').value = p.category; $('#fBrand').value = p.brand; $('#fCond').value = p.condition || ''; $('#fStock').value = p.stock || 'in';
   $('#fReg').value = p.regPrice || ''; $('#fSale').value = p.salePrice || '';
-  $('#fTitle').value = p.title || ''; $('#fBadge').value = p.badge || '';
+  $('#fTitle').value = p.title || ''; $('#fBadge').value = p.badge || ''; $('#fVideo').value = p.video || '';
   $('#fDesc').value = p.desc || ''; $('#fSpecs').value = p.specs || '';
   formImgs = imgsOf(p).slice(); $('#fImg').value = ''; $('#fFile').value = '';
   showGallery(); openModal('pModal');
@@ -519,6 +533,8 @@ function saveProduct() {
   const title = $('#fTitle').value.trim(), sale = $('#fSale').value;
   if (!$('#fBrand').value.trim()) $('#fBrand').value = 'Generic';
   if (!title || !sale) { toast('পণ্যের নাম ও অফার মূল্য দিতে হবে'); return; }
+  const vurl = $('#fVideo').value.trim();
+  if (vurl && !ytId(vurl)) { toast('YouTube ভিডিওর লিংকটা ঠিক নয়। ঠিক করুন বা ঘরটা খালি রাখুন।'); return; }
   const item = {
     id: editId || 'p_' + uid(),
     category: $('#fCat').value, brand: $('#fBrand').value, condition: $('#fCond').value, stock: $('#fStock').value,
@@ -526,6 +542,7 @@ function saveProduct() {
     title, images: formImgs.slice(), image: formImgs[0] || '', desc: $('#fDesc').value.trim(), specs: $('#fSpecs').value.trim()
   };
   const badge = $('#fBadge').value.trim(); if (badge) item.badge = badge;
+  if (vurl) item.video = vurl;
   if (editId) { const i = S.products.findIndex(p => p.id === editId); S.products[i] = item; } else S.products.unshift(item);
   setDirty(); closeModal('pModal'); renderProducts(); toast('সেভ হয়েছে। পাবলিশ চাপলে লাইভ হবে।');
 }
@@ -591,7 +608,9 @@ $('#cardList').addEventListener('click', e => {
 
 
 /* ---------- INFO (branches / features / faq / about) ---------- */
+function ytId(u) { u = String(u || '').trim(); if (!u) return ''; const m = u.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:.*&)?v=|embed\/|shorts\/|live\/|v\/))([\w-]{11})/i); if (m) return m[1]; return /^[\w-]{11}$/.test(u) ? u : ''; }
 const LISTS = {
+  videos: { box: '#lVideos', label: 'ভিডিও', blank: { title: '', url: '' }, fields: [['title', 'ভিডিওর শিরোনাম'], ['url', 'YouTube লিংক']] },
   categories: { box: '#lCats', label: 'ক্যাটাগরি', blank: { name: 'নতুন ক্যাটাগরি', icon: '📦' }, fields: [['name', 'নাম'], ['icon', 'আইকন (ইমোজি)']] },
   branches: { box: '#lBranches', label: 'শাখা', blank: { name: 'নতুন শাখা', address: '', hours: '', phone: '', mapUrl: '' },
     fields: [['name', 'শাখার নাম'], ['address', 'ঠিকানা'], ['hours', 'খোলার সময়'], ['phone', 'ফোন'], ['mapUrl', 'Google Map লিংক (ঐচ্ছিক)']] },
@@ -609,16 +628,25 @@ function renderInfo() {
         ${L.fields.map(([f, lb]) => `<label>${lb}</label>${f === 'a' ? `<textarea data-l="${k}" data-i="${i}" data-k="${f}">${esc(it[f] || '')}</textarea>` : `<input data-l="${k}" data-i="${i}" data-k="${f}" value="${esc(it[f] || '')}" />`}`).join('')}
       </div>`).join('') : '<div class="empty">কিছু নেই।</div>';
   });
+  updVideoStatus();
+}
+function updVideoStatus() {
+  document.querySelectorAll('#lVideos .cardbox').forEach((box, i) => {
+    const it = S.videos[i]; if (!it) return; const id = ytId(it.url);
+    let st = box.querySelector('.vst'); if (!st) { st = document.createElement('div'); st.className = 'vst hint'; st.style.margin = '8px 0 0'; box.appendChild(st); }
+    st.innerHTML = !it.url ? '' : id ? `<span style="color:#86efac">✔ সঠিক লিংক</span><br><img src="https://i.ytimg.com/vi/${id}/mqdefault.jpg" style="height:72px;border-radius:6px;margin-top:6px">` : '<span style="color:#fca5a5">✖ লিংকটা YouTube ভিডিওর বলে চেনা যাচ্ছে না</span>';
+  });
 }
 function addItem(k) { S[k].push(Object.assign({}, LISTS[k].blank)); setDirty(); renderInfo(); refreshCatUI(); }
 $('#abTitle').oninput = e => { S.about.title = e.target.value; setDirty(); };
 $('#abText').oninput = e => { S.about.text = e.target.value; setDirty(); };
-$('#tInfo').addEventListener('input', e => { const t = e.target; if (t.dataset.l && t.dataset.k) {
+$('main').addEventListener('input', e => { const t = e.target; if (t.dataset.l && t.dataset.k) {
     const it = S[t.dataset.l][t.dataset.i];
     if (t.dataset.l === 'categories' && t.dataset.k === 'name') { const old = it.name; S.products.forEach(p => { if (p.category === old) p.category = t.value; }); }
     it[t.dataset.k] = t.value; setDirty();
+    if (t.dataset.l === 'videos') updVideoStatus();
   } });
-$('#tInfo').addEventListener('click', e => {
+$('main').addEventListener('click', e => {
   const b = e.target.closest('button[data-l]'); if (!b) return;
   const a = S[b.dataset.l], i = Number(b.dataset.i);
   if (b.dataset.a === 'rm') {
