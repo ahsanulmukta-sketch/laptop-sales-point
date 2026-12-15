@@ -63,13 +63,21 @@
   #log { background: #050c19; border: 1px solid var(--line); border-radius: 8px; padding: 10px; font-family: Consolas, monospace; font-size: 12px; max-height: 240px; overflow-y: auto; white-space: pre-wrap; margin-top: 10px; }
   .steps { background: var(--panel2); border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; font-size: 13px; line-height: 1.8; color: #cfe0ff; margin-bottom: 8px; }
   .steps code { background: #0a1427; padding: 1px 6px; border-radius: 4px; color: var(--accent); }
+  .gg { display: grid; grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); gap: 10px; margin-top: 10px; }
+  .gi { position: relative; background: #0a1427; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+  .gi img { width: 100%; height: 84px; object-fit: cover; display: block; }
+  .gi .bar { display: flex; justify-content: space-between; gap: 2px; padding: 4px; }
+  .gi .bar button { flex: 1; background: var(--panel2); color: var(--text); border: 1px solid var(--line); border-radius: 5px; font-size: 12px; padding: 2px 0; }
+  .gi .bar button.d { color: #fca5a5; }
+  .gi .star { position: absolute; top: 4px; left: 4px; background: #f59e0b; color: #000; font-size: 11px; font-weight: 800; padding: 1px 7px; border-radius: 10px; }
+  .badge.low { color: #fca5a5; border-color: #7f1d1d; background: rgba(127,29,29,.25); }
   .empty { text-align: center; color: var(--muted); padding: 30px; }
 </style>
 </head>
 <body>
 
 <header>
-  <h1>⚙ LSP Admin Panel<small>ল্যাপটপ সেলস পয়েন্ট — অ্যাডমিন প্যানেল</small></h1>
+  <h1>⚙ LSP Admin Panel<small>ল্যাপটপ সেলস পয়েন্ট — অ্যাডমিন প্যানেল • সংস্করণ ৩ (একাধিক ছবি সহ)</small></h1>
   <div class="hbtns">
     <span id="connBadge" class="badge">সংযুক্ত নয়</span>
     <span id="dirtyBadge" class="badge warn" style="display:none">● সেভ করা হয়নি</span>
@@ -95,6 +103,7 @@
     <div class="toolbar">
       <input id="pSearch" placeholder="পণ্য খুঁজুন..." />
       <select id="pFilter"><option value="">সব ক্যাটাগরি</option></select>
+      <select id="pImgF"><option value="">ছবি: সব পণ্য</option><option value="low">ছবি ৫টির কম</option><option value="ok">ছবি ৫টি বা বেশি</option></select>
       <button class="btn primary" onclick="openProduct(null)">＋ নতুন পণ্য</button>
       <button class="btn" onclick="openImport()">📥 তালিকা ইমপোর্ট</button>
     </div>
@@ -104,7 +113,7 @@
   <!-- SLIDES -->
   <section id="tSlides" class="pane">
     <h2>ব্যানার স্লাইড</h2>
-    <p class="hint">হোম পেজের উপরে যে স্লাইড দেখা যায়। একটি স্লাইড দিলে ব্যানার স্থির থাকবে, একাধিক দিলে ৪.৫ সেকেন্ড পর পর নিজে নিজে বদলাবে। সেরা সাইজ: <b>১৬০০×৬০০</b> (চওড়া ছবি)। কোনো স্লাইড না দিলে ডিফল্ট ব্যানার দেখাবে।</p>
+    <p class="hint">হোম পেজের উপরে যে স্লাইড দেখা যায়। একটি স্লাইড দিলে ব্যানার স্থির থাকবে, একাধিক দিলে ৪.৫ সেকেন্ড পর পর নিজে নিজে বদলাবে। এখন স্লাইড প্রায় পুরো প্রথম পেজ জুড়ে দেখায়, তাই বড় চওড়া ছবি দিন। সেরা সাইজ: <b>১৯২০×১০০০</b>। কোনো স্লাইড না দিলে ডিফল্ট ব্যানার দেখাবে।</p>
     <div class="toolbar">
       <label class="btn primary" style="margin:0;cursor:pointer">＋ স্লাইড আপলোড
         <input type="file" accept="image/*" multiple id="slideFile" style="display:none" />
@@ -207,7 +216,7 @@
 <div id="pModal" class="modal"><div class="mbox">
   <h3 id="pmTitle">নতুন পণ্য</h3>
   <div class="row">
-    <div><label>ক্যাটাগরি *</label><select id="fCat"></select></div>
+    <div><label>ক্যাটাগরি * <a href="#" onclick="quickCat();return false" style="color:var(--accent);font-weight:600">＋ নতুন ক্যাটাগরি</a></label><select id="fCat"></select></div>
     <div><label>ব্র্যান্ড *</label><input id="fBrand" list="brandList" placeholder="HP, Dell, Tenda..." /><datalist id="brandList"></datalist></div>
   </div>
   <div class="row">
@@ -223,12 +232,13 @@
   <label>সংক্ষিপ্ত বিবরণ</label><input id="fDesc" />
   <label>স্পেসিফিকেশন (প্রতি লাইনে একটি, <code>নাম: মান</code> ফরম্যাটে)</label>
   <textarea id="fSpecs" placeholder="Processor: Intel Core i5&#10;RAM: 8GB DDR4"></textarea>
-  <label>পণ্যের ছবি</label>
+  <label>পণ্যের ছবি <span id="gCount" class="badge"></span></label>
+  <p class="hint" style="margin:0 0 6px">প্রতিটি পণ্যে <b>কমপক্ষে ৫টি</b> ছবি দিন (সামনে, পেছনে, পাশ, খোলা অবস্থা, চার্জারসহ ইত্যাদি)। প্রথম ছবিটাই মূল ছবি (★), বাকিগুলো পণ্যের গ্যালারিতে দেখাবে। সর্বোচ্চ ১২টি।</p>
   <div class="toolbar" style="margin:0">
-    <label class="btn" style="margin:0;cursor:pointer">ছবি আপলোড<input type="file" accept="image/*" id="fFile" style="display:none" /></label>
-    <input id="fImg" placeholder="অথবা ছবির URL / img/xxx.jpg" />
+    <label class="btn primary" style="margin:0;cursor:pointer">＋ ছবি আপলোড (একসাথে অনেক)<input type="file" accept="image/*" multiple id="fFile" style="display:none" /></label>
+    <input id="fImg" placeholder="অথবা ছবির URL পেস্ট করে Enter চাপুন" />
   </div>
-  <img id="fPrev" class="imgprev" />
+  <div id="gGrid" class="gg"></div>
   <div class="mfoot">
     <button class="btn" onclick="closeModal('pModal')">বাতিল</button>
     <button class="btn primary" onclick="saveProduct()">পণ্য সেভ করুন</button>
@@ -356,6 +366,7 @@ function closeModal(id) { $('#' + id).classList.remove('open'); }
 function openModal(id) { $('#' + id).classList.add('open'); }
 const toB64 = s => btoa(unescape(encodeURIComponent(s)));
 const fromB64 = b => decodeURIComponent(escape(atob(b.replace(/\s/g, ''))));
+const imgsOf = p => (Array.isArray(p.images) && p.images.length) ? p.images : (p.image ? [p.image] : []);
 const imgSrc = p => (p && pending[p]) || p || '';
 const repoPath = p => (cfg.root ? cfg.root.replace(/^\/+|\/+$/g, '') + '/' : '') + p;
 const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
@@ -374,7 +385,7 @@ function normalize(d) {
   }
   ['card1Title', 'card1Desc', 'card2Title', 'card2Desc'].forEach(k => delete b[k]);
   d.products = Array.isArray(d.products) ? d.products : [];
-  d.products.forEach(p => { p.condition = p.condition || ''; p.stock = p.stock || 'in'; });
+  d.products.forEach(p => { p.condition = p.condition || ''; p.stock = p.stock || 'in'; if (!Array.isArray(p.images)) p.images = p.image ? [p.image] : []; });
   if (!Array.isArray(d.categories) || !d.categories.length) d.categories = DEFAULT_CATEGORIES.map(c => Object.assign({}, c));
   d.products.forEach(p => { if (p.category && !d.categories.some(c => c.name === p.category)) d.categories.push({ name: p.category, icon: '📦' }); });
   Object.assign(d.settings, { shopName: d.settings.shopName || 'Laptop Sales Point', tagline: d.settings.tagline || '', announce: d.settings.announce || '', hours: d.settings.hours || '', fbUrl: d.settings.fbUrl || '' });
@@ -426,13 +437,13 @@ document.querySelectorAll('.tab').forEach(b => b.onclick = () => {
 function fillSelect(sel, arr, blank) { sel.innerHTML = (blank ? `<option value="">${blank}</option>` : '') + arr.map(v => `<option value="${esc(v)}">${esc(v)}</option>`).join(''); }
 function renderProducts() {
   const q = $('#pSearch').value.toLowerCase().trim(), f = $('#pFilter').value;
-  const list = S.products.filter(p => (!f || p.category === f) && (!q || (p.title + ' ' + p.brand).toLowerCase().includes(q)));
+  const list = S.products.filter(p => (!f || p.category === f) && (!$('#pImgF').value || ($('#pImgF').value === 'low' ? imgsOf(p).length < 5 : imgsOf(p).length >= 5)) && (!q || (p.title + ' ' + p.brand).toLowerCase().includes(q)));
   $('#pCount').textContent = S.products.length + ' টি';
   $('#pList').innerHTML = list.length ? list.map(p => `
     <div class="pitem">
-      <img src="${esc(imgSrc(p.image))}" onerror="this.style.opacity=.3" />
+      <img src="${esc(imgSrc(imgsOf(p)[0] || ''))}" onerror="this.style.opacity=.3" />
       <div class="pinfo"><b>${esc(p.title)}</b>
-        <span>${esc(p.category)} • ${esc(p.brand)} • ${esc(p.condition || '')} ${p.badge ? '• 🏷 ' + esc(p.badge) : ''} • <b style="color:${p.stock === 'out' ? '#f87171' : '#4ade80'}">${p.stock === 'out' ? 'স্টক নেই' : 'স্টকে আছে'}</b></span><br>
+        <span>${esc(p.category)} • ${esc(p.brand)} • ${esc(p.condition || '')} ${p.badge ? '• 🏷 ' + esc(p.badge) : ''} • <span class="badge ${imgsOf(p).length < 5 ? 'low' : 'ok'}">📷 ${imgsOf(p).length}</span> • <b style="color:${p.stock === 'out' ? '#f87171' : '#4ade80'}">${p.stock === 'out' ? 'স্টক নেই' : 'স্টকে আছে'}</b></span><br>
         <span class="price">৳${Number(p.salePrice).toLocaleString()}</span> ${p.regPrice ? `<span style="text-decoration:line-through">৳${Number(p.regPrice).toLocaleString()}</span>` : ''}
       </div>
       <div class="pact">
@@ -453,26 +464,57 @@ $('#pList').addEventListener('click', e => {
   if (b.dataset.a === 'copy') { const c = Object.assign({}, S.products[i], { id: 'p_' + uid(), title: S.products[i].title + ' (copy)' }); S.products.splice(i, 0, c); setDirty(); renderProducts(); toast('কপি হয়েছে'); }
   if (b.dataset.a === 'del') { if (confirm('ডিলিট করবেন: ' + S.products[i].title + ' ?')) { S.products.splice(i, 1); setDirty(); renderProducts(); toast('ডিলিট হয়েছে। এখন পাবলিশ চাপুন।'); } }
 });
-$('#pSearch').oninput = renderProducts; $('#pFilter').onchange = renderProducts;
+$('#pSearch').oninput = renderProducts; $('#pFilter').onchange = renderProducts; $('#pImgF').onchange = renderProducts;
 
-let editId = null, formImg = '';
-function showFormImg() { const im = $('#fPrev'); const s = imgSrc(formImg); im.style.display = s ? 'block' : 'none'; im.src = s; }
+let editId = null, formImgs = [];
+const MAX_IMG = 12;
+function showGallery() {
+  const n = formImgs.length, c = $('#gCount');
+  c.textContent = n + ' টি ছবি' + (n < 5 ? ' (আরও ' + (5 - n) + 'টি দিন)' : ' ✔'); c.className = 'badge ' + (n < 5 ? 'low' : 'ok');
+  $('#gGrid').innerHTML = formImgs.map((u, i) => `<div class="gi">${i === 0 ? '<span class="star">★ মূল</span>' : ''}<img src="${esc(imgSrc(u))}" onerror="this.style.opacity=.3" />
+    <div class="bar"><button data-g="main" data-i="${i}" title="মূল ছবি করুন">★</button><button data-g="l" data-i="${i}">←</button><button data-g="r" data-i="${i}">→</button><button class="d" data-g="del" data-i="${i}">✕</button></div></div>`).join('');
+}
+$('#gGrid').addEventListener('click', e => {
+  const b = e.target.closest('button[data-g]'); if (!b) return;
+  const i = Number(b.dataset.i), a = formImgs;
+  if (b.dataset.g === 'del') a.splice(i, 1);
+  if (b.dataset.g === 'main' && i > 0) a.unshift(a.splice(i, 1)[0]);
+  if (b.dataset.g === 'l' && i > 0) [a[i - 1], a[i]] = [a[i], a[i - 1]];
+  if (b.dataset.g === 'r' && i < a.length - 1) [a[i + 1], a[i]] = [a[i], a[i + 1]];
+  showGallery();
+});
+function quickCat() {
+  const n = (prompt('নতুন ক্যাটাগরির নাম লিখুন (যেমন: Printer, Speaker, Camera):') || '').trim(); if (!n) return;
+  if (catNames().some(c => c.toLowerCase() === n.toLowerCase())) { toast('এই ক্যাটাগরি আগেই আছে'); $('#fCat').value = catNames().find(c => c.toLowerCase() === n.toLowerCase()); return; }
+  S.categories.push({ name: n, icon: '📦' }); setDirty(); refreshCatUI(); $('#fCat').value = n; toast('ক্যাটাগরি যোগ হয়েছে। আইকন বদলাতে "শাখা ও তথ্য" ট্যাব দেখুন।');
+}
 function openProduct(id) {
   editId = id;
-  const p = id ? S.products.find(x => x.id === id) : { category: catNames()[0] || 'Laptop', brand: '', condition: '', stock: 'in', regPrice: '', salePrice: '', title: '', badge: '', desc: '', specs: '', image: '' };
+  const p = id ? S.products.find(x => x.id === id) : { category: catNames()[0] || 'Laptop', brand: '', condition: '', stock: 'in', regPrice: '', salePrice: '', title: '', badge: '', desc: '', specs: '', images: [] };
   $('#pmTitle').textContent = id ? 'পণ্য এডিট' : 'নতুন পণ্য';
   $('#fCat').value = p.category; $('#fBrand').value = p.brand; $('#fCond').value = p.condition || ''; $('#fStock').value = p.stock || 'in';
   $('#fReg').value = p.regPrice || ''; $('#fSale').value = p.salePrice || '';
   $('#fTitle').value = p.title || ''; $('#fBadge').value = p.badge || '';
   $('#fDesc').value = p.desc || ''; $('#fSpecs').value = p.specs || '';
-  formImg = p.image || ''; $('#fImg').value = formImg; $('#fFile').value = '';
-  showFormImg(); openModal('pModal');
+  formImgs = imgsOf(p).slice(); $('#fImg').value = ''; $('#fFile').value = '';
+  showGallery(); openModal('pModal');
 }
 $('#fFile').onchange = async e => {
-  const f = e.target.files[0]; if (!f) return;
-  try { formImg = await addImage(f, 'p', 1000); $('#fImg').value = formImg; showFormImg(); } catch (err) { toast('ছবি পড়া যায়নি'); }
+  const files = [...e.target.files]; e.target.value = ''; if (!files.length) return;
+  let skipped = 0, failed = 0;
+  for (const f of files) {
+    if (formImgs.length >= MAX_IMG) { skipped++; continue; }
+    try { formImgs.push(await addImage(f, 'p', 900)); showGallery(); } catch (err) { failed++; }
+  }
+  if (skipped) toast('সর্বোচ্চ ' + MAX_IMG + 'টি ছবি রাখা যায়, ' + skipped + 'টি বাদ গেছে');
+  else if (failed) toast(failed + 'টি ছবি পড়া যায়নি');
 };
-$('#fImg').oninput = e => { formImg = e.target.value.trim(); showFormImg(); };
+$('#fImg').addEventListener('keydown', e => {
+  if (e.key !== 'Enter') return; e.preventDefault();
+  const v = e.target.value.trim(); if (!v) return;
+  if (formImgs.length >= MAX_IMG) { toast('সর্বোচ্চ ' + MAX_IMG + 'টি ছবি'); return; }
+  formImgs.push(v); e.target.value = ''; showGallery();
+});
 function saveProduct() {
   const title = $('#fTitle').value.trim(), sale = $('#fSale').value;
   if (!$('#fBrand').value.trim()) $('#fBrand').value = 'Generic';
@@ -481,7 +523,7 @@ function saveProduct() {
     id: editId || 'p_' + uid(),
     category: $('#fCat').value, brand: $('#fBrand').value, condition: $('#fCond').value, stock: $('#fStock').value,
     regPrice: Number($('#fReg').value) || 0, salePrice: Number(sale),
-    title, image: formImg, desc: $('#fDesc').value.trim(), specs: $('#fSpecs').value.trim()
+    title, images: formImgs.slice(), image: formImgs[0] || '', desc: $('#fDesc').value.trim(), specs: $('#fSpecs').value.trim()
   };
   const badge = $('#fBadge').value.trim(); if (badge) item.badge = badge;
   if (editId) { const i = S.products.findIndex(p => p.id === editId); S.products[i] = item; } else S.products.unshift(item);
@@ -670,15 +712,20 @@ async function loadLocal() {
 
 function log(m) { const l = $('#log'); l.textContent += m + '\n'; l.scrollTop = l.scrollHeight; }
 function referencedImages() {
-  const set = new Set([...S.products.map(p => p.image), ...S.banners.slides, S.banners.bannerImg]);
+  const set = new Set([...S.products.flatMap(p => imgsOf(p)), ...S.banners.slides, S.banners.bannerImg]);
   return [...set].filter(p => p && pending[p]);
 }
-async function putFile(path, b64, msg, sha) {
-  const body = { message: msg, content: b64, branch: cfg.branch }; if (sha) body.sha = sha;
-  return gh(contentsUrl(path), { method: 'PUT', body: JSON.stringify(body) });
-}
-async function getSha(path) {
-  try { const j = await gh(contentsUrl(path) + '?ref=' + encodeURIComponent(cfg.branch)); return j.sha; } catch (e) { if (e.status === 404) return undefined; throw e; }
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+async function ghRetry(path, opt) {
+  for (let t = 0; ; t++) {
+    try { return await gh(path, opt); }
+    catch (e) {
+      const m = String(e.message || '').toLowerCase();
+      const slow = e.status === 429 || (e.status === 403 && /rate limit|abuse|secondary/.test(m)) || e.status >= 500;
+      if (slow && t < 6) { const w = Math.min(90, 10 * (t + 1)); log(`  ⏳ GitHub একটু থামতে বলছে, ${w} সেকেন্ড অপেক্ষা...`); await sleep(w * 1000); continue; }
+      throw e;
+    }
+  }
 }
 async function publish() {
   if (!connected() && $('#cRepo').value.trim() && $('#cToken').value.trim()) await saveConnect(false);
@@ -686,21 +733,30 @@ async function publish() {
   $('#log').textContent = ''; $('#pubClose').disabled = true; openModal('pubModal');
   try {
     const imgs = referencedImages();
-    log(`ছবি আপলোড: ${imgs.length} টি`);
+    log(`নতুন ছবি: ${imgs.length} টি`);
+    if (imgs.length > 70) log('⚠ একসাথে অনেক ছবি। GitHub-এর সীমা (ঘণ্টায় প্রায় ৫০০ অনুরোধ) পেরোলে নিজে থেকে অপেক্ষা করবে। পরের বার ৭০টির মতো ছবি করে পাবলিশ করলে দ্রুত হবে।');
+    const ref = await ghRetry(`/repos/${cfg.repo}/git/ref/heads/${encodeURI(cfg.branch)}`);
+    const parent = ref.object.sha;
+    const pc = await ghRetry(`/repos/${cfg.repo}/git/commits/${parent}`);
+    const entries = []; let n = 0;
     for (const p of imgs) {
-      log('  ↑ ' + p);
-      const sha = await getSha(p);
-      await putFile(p, pending[p].split(',')[1], 'Admin: upload ' + p, sha);
-      delete pending[p];
+      n++; log(`  ↑ (${n}/${imgs.length}) ${p}`);
+      const b = await ghRetry(`/repos/${cfg.repo}/git/blobs`, { method: 'POST', body: JSON.stringify({ content: pending[p].split(',')[1], encoding: 'base64' }) });
+      entries.push({ path: repoPath(p), mode: '100644', type: 'blob', sha: b.sha });
+      await sleep(350);
     }
-    log('data.json সেভ হচ্ছে...');
-    const sha = await getSha('data.json');
-    await putFile('data.json', toB64(JSON.stringify(S, null, 2)), 'Admin: update store data', sha);
+    entries.push({ path: repoPath('data.json'), mode: '100644', type: 'blob', content: JSON.stringify(S, null, 2) });
+    log('সব ফাইল একটি commit-এ জমা হচ্ছে...');
+    const tree = await ghRetry(`/repos/${cfg.repo}/git/trees`, { method: 'POST', body: JSON.stringify({ base_tree: pc.tree.sha, tree: entries }) });
+    const commit = await ghRetry(`/repos/${cfg.repo}/git/commits`, { method: 'POST', body: JSON.stringify({ message: `Admin: update store data (${imgs.length} images)`, tree: tree.sha, parents: [parent] }) });
+    await ghRetry(`/repos/${cfg.repo}/git/refs/heads/${encodeURI(cfg.branch)}`, { method: 'PATCH', body: JSON.stringify({ sha: commit.sha }) });
+    imgs.forEach(p => delete pending[p]);
     log('\n✅ পাবলিশ শেষ! হোস্ট ডিপ্লয় করলে প্রায় ১ মিনিটে সাইটে লাইভ হবে।');
     setDirty(false); renderAll(); toast('✅ পাবলিশ হয়েছে!');
   } catch (e) {
     log('\n❌ সমস্যা: ' + e.message);
     if (e.status === 401 || e.status === 403 || e.status === 404) log('টোকেন / repo নাম / অনুমতি (Contents: Read and write) যাচাই করুন।');
+    if (e.status === 422 || e.status === 409) log('অন্য কোথাও repo বদলেছে মনে হচ্ছে। আবার Publish চাপুন।');
   }
   $('#pubClose').disabled = false;
 }
