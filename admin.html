@@ -6,6 +6,9 @@
 <meta name="robots" content="noindex,nofollow" />
 <title>LSP Admin Panel</title>
 <style>
+.sec{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:12px 0;background:rgba(255,255,255,.02)}
+.sec-h{font-weight:700;font-size:15px;margin-bottom:6px}.sec-h small{font-weight:400;font-size:12px;color:var(--muted)}
+
   :root { --bg:#07101f; --panel:#0e1a30; --panel2:#13233f; --line:#22385c; --text:#e6f0ff; --muted:#8fa6c8; --accent:#22d3ee; --blue:#2563eb; --ok:#16a34a; --danger:#ef4444; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: 'Segoe UI', system-ui, sans-serif; background: radial-gradient(ellipse at 20% 0%, #0f2a5c 0%, transparent 55%), var(--bg); color: var(--text); min-height: 100vh; }
@@ -104,7 +107,7 @@
     <div class="toolbar">
       <input id="pSearch" placeholder="পণ্য খুঁজুন..." />
       <select id="pFilter"><option value="">সব ক্যাটাগরি</option></select>
-      <select id="pImgF"><option value="">ছবি: সব পণ্য</option><option value="low">ছবি ৬টির কম</option><option value="ok">ছবি ৬টি বা বেশি</option></select>
+      <select id="pImgF"><option value="">ছবি: সব পণ্য</option><option value="low">ছবি ৫টির কম</option><option value="ok">ছবি ৫টি বা বেশি</option></select>
       <button class="btn primary" onclick="openProduct(null)">＋ নতুন পণ্য</button>
       <button class="btn" onclick="openImport()">📥 তালিকা ইমপোর্ট</button>
     </div>
@@ -241,11 +244,18 @@
   </div>
   <label>YouTube ভিডিও লিংক (ঐচ্ছিক — এই পণ্যের নিজস্ব ভিডিও)</label><input id="fVideo" placeholder="https://www.youtube.com/watch?v=..." />
   <label>অফার ব্যাজ (ঐচ্ছিক, যেমন: Hot Offer, New)</label><input id="fBadge" maxlength="20" />
-  <label>সংক্ষিপ্ত বিবরণ</label><input id="fDesc" />
-  <label>স্পেসিফিকেশন (প্রতি লাইনে একটি, <code>নাম: মান</code> ফরম্যাটে)</label>
-  <textarea id="fSpecs" placeholder="Processor: Intel Core i5&#10;RAM: 8GB DDR4"></textarea>
+  <div class="sec">
+    <div class="sec-h">📝 বিবরণ <small>(Description — ওয়েবসাইটের "Description" ট্যাবে দেখাবে)</small></div>
+    <p class="hint" style="margin:0 0 6px">প্রতি লাইনে একটি পয়েন্ট লিখুন, অথবা <b>•</b> দিয়ে আলাদা করুন।</p>
+    <textarea id="fDesc" rows="4" placeholder="Intel Core i5 • 8GB RAM • 256GB SSD&#10;13.3 inch FHD Display"></textarea>
+  </div>
+  <div class="sec">
+    <div class="sec-h">📋 স্পেসিফিকেশন <small>(Specification — "Specification" ট্যাবে টেবিল হয়ে দেখাবে)</small></div>
+    <p class="hint" style="margin:0 0 6px">প্রতি লাইনে একটি, <code>নাম: মান</code> ফরম্যাটে।</p>
+    <textarea id="fSpecs" rows="6" placeholder="Processor: Intel Core i5&#10;RAM: 8GB DDR4"></textarea>
+  </div>
   <label>পণ্যের ছবি <span id="gCount" class="badge"></span></label>
-  <p class="hint" style="margin:0 0 6px">প্রতিটি পণ্যে <b>কমপক্ষে ৬টি</b> ছবি দিন (সামনে, পেছনে, পাশ, খোলা অবস্থা, চার্জারসহ ইত্যাদি)। প্রথম ছবিটাই মূল ছবি (★), বাকিগুলো পণ্যের গ্যালারিতে দেখাবে। সর্বোচ্চ ১২টি।</p>
+  <p class="hint" style="margin:0 0 6px">প্রতিটি পণ্যে <b>কমপক্ষে ৫টি</b> ছবি দিন (সামনে, পেছনে, পাশ, খোলা অবস্থা, চার্জারসহ ইত্যাদি)। প্রথম ছবিটাই মূল ছবি (★), বাকিগুলো পণ্যের গ্যালারিতে দেখাবে। সর্বোচ্চ ১২টি।</p>
   <div class="toolbar" style="margin:0">
     <label class="btn primary" style="margin:0;cursor:pointer">＋ ছবি আপলোড (একসাথে অনেক)<input type="file" accept="image/*" multiple id="fFile" style="display:none" /></label>
     <input id="fImg" placeholder="অথবা ছবির URL পেস্ট করে Enter চাপুন" />
@@ -451,13 +461,13 @@ document.querySelectorAll('.tab').forEach(b => b.onclick = () => {
 function fillSelect(sel, arr, blank) { sel.innerHTML = (blank ? `<option value="">${blank}</option>` : '') + arr.map(v => `<option value="${esc(v)}">${esc(v)}</option>`).join(''); }
 function renderProducts() {
   const q = $('#pSearch').value.toLowerCase().trim(), f = $('#pFilter').value;
-  const list = S.products.filter(p => (!f || p.category === f) && (!$('#pImgF').value || ($('#pImgF').value === 'low' ? imgsOf(p).length < 6 : imgsOf(p).length >= 6)) && (!q || (p.title + ' ' + p.brand).toLowerCase().includes(q)));
+  const list = S.products.filter(p => (!f || p.category === f) && (!$('#pImgF').value || ($('#pImgF').value === 'low' ? imgsOf(p).length < 5 : imgsOf(p).length >= 5)) && (!q || (p.title + ' ' + p.brand).toLowerCase().includes(q)));
   $('#pCount').textContent = S.products.length + ' টি';
   $('#pList').innerHTML = list.length ? list.map(p => `
     <div class="pitem">
       <img src="${esc(imgSrc(imgsOf(p)[0] || ''))}" onerror="this.style.opacity=.3" />
       <div class="pinfo"><b>${esc(p.title)}</b>
-        <span>${esc(p.category)} • ${esc(p.brand)} • ${esc(p.condition || '')} ${p.badge ? '• 🏷 ' + esc(p.badge) : ''} • <span class="badge ${imgsOf(p).length < 6 ? 'low' : 'ok'}">📷 ${imgsOf(p).length}</span> • <b style="color:${p.stock === 'out' ? '#f87171' : '#4ade80'}">${p.stock === 'out' ? 'স্টক নেই' : 'স্টকে আছে'}</b></span><br>
+        <span>${esc(p.category)} • ${esc(p.brand)} • ${esc(p.condition || '')} ${p.badge ? '• 🏷 ' + esc(p.badge) : ''} • <span class="badge ${imgsOf(p).length < 5 ? 'low' : 'ok'}">📷 ${imgsOf(p).length}</span> • <b style="color:${p.stock === 'out' ? '#f87171' : '#4ade80'}">${p.stock === 'out' ? 'স্টক নেই' : 'স্টকে আছে'}</b></span><br>
         <span class="price">৳${Number(p.salePrice).toLocaleString()}</span> ${p.regPrice ? `<span style="text-decoration:line-through">৳${Number(p.regPrice).toLocaleString()}</span>` : ''}
       </div>
       <div class="pact">
@@ -484,7 +494,7 @@ let editId = null, formImgs = [];
 const MAX_IMG = 12;
 function showGallery() {
   const n = formImgs.length, c = $('#gCount');
-  c.textContent = n + ' টি ছবি' + (n < 6 ? ' (আরও ' + (6 - n) + 'টি দিন)' : ' ✔'); c.className = 'badge ' + (n < 6 ? 'low' : 'ok');
+  c.textContent = n + ' টি ছবি' + (n < 5 ? ' (আরও ' + (5 - n) + 'টি দিন)' : ' ✔'); c.className = 'badge ' + (n < 5 ? 'low' : 'ok');
   $('#gGrid').innerHTML = formImgs.map((u, i) => `<div class="gi">${i === 0 ? '<span class="star">★ মূল</span>' : ''}<img src="${esc(imgSrc(u))}" onerror="this.style.opacity=.3" />
     <div class="bar"><button data-g="main" data-i="${i}" title="মূল ছবি করুন">★</button><button data-g="l" data-i="${i}">←</button><button data-g="r" data-i="${i}">→</button><button class="d" data-g="del" data-i="${i}">✕</button></div></div>`).join('');
 }
