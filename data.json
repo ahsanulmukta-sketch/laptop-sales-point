@@ -11,7 +11,8 @@
     "tagline": "Your Trusted Laptop Partner • Rajshahi",
     "announce": "🛡 15 Days Replacement Warranty   •   🔧 1 Year Free Service Warranty   •   🎁 Free Bag & Original Charger   •   🚚 Cash on Delivery Across Bangladesh",
     "hours": "",
-    "fbUrl": ""
+    "fbUrl": "",
+    "youtubeUrl": ""
   },
   "banners": {
     "bannerImg": "img/banner.jpg",
@@ -47,7 +48,8 @@
       "specs": "Processor: Intel Core i5-5200U 5th Generation\nRAM: 8GB DDR3L 1600MHz\nStorage: 256GB SATA SSD\nDisplay: 13.3 inch FHD Touch Display",
       "image": "",
       "stock": "in",
-      "id": "p029"
+      "id": "p029",
+      "images": []
     },
     {
       "title": "Dell Inspiron 15 3000 core i3 11thgen ram 8gb nvme ssd 256gb,hdd1tb",
@@ -60,7 +62,8 @@
       "specs": "Processor: Intel Core i3-1115G4 11th Generation\nRAM: 8GB DDR4 2666MHz\nStorage: 256GB M.2 PCIe NVMe SSD + 1TB HDD\nDisplay: 15.6 inch FHD Display",
       "image": "",
       "stock": "in",
-      "id": "p030"
+      "id": "p030",
+      "images": []
     },
     {
       "title": "Dell Latitude 5300 Core i5 8th Gen 8GB RAM Laptop",
@@ -73,7 +76,8 @@
       "specs": "Processor: Intel Core i5-8265U 8th Generation\nRAM: 8GB DDR4 2400MHz\nStorage: 256GB M.2 PCIe NVMe SSD\nDisplay: 13.3 inch FHD Display",
       "image": "",
       "stock": "in",
-      "id": "p032"
+      "id": "p032",
+      "images": []
     },
     {
       "title": "Dell Latitude 5410, Core i5 10th Gen 8/256",
@@ -86,7 +90,8 @@
       "specs": "Processor: Intel Core i5-10210U 10th Generation\nRAM: 8GB DDR4 2666MHz\nStorage: 256GB M.2 PCIe NVMe SSD\nDisplay: 14 inch FHD Display",
       "image": "",
       "stock": "in",
-      "id": "p033"
+      "id": "p033",
+      "images": []
     },
     {
       "title": "Dell Latitude 5420 Core i5 11th Gen 8/256",
@@ -99,7 +104,8 @@
       "specs": "Processor: Intel Core i5-1135G7 11th Gen Generation\nRAM: 8GB DDR4 2666MHz\nStorage: 256GB M.2 PCIe Nvme\nDisplay: 14 inch FHD Display",
       "image": "",
       "stock": "in",
-      "id": "p034"
+      "id": "p034",
+      "images": []
     },
     {
       "title": "HP 15s-eq2555AU Ryzen 5 5500U 15.6\" FHD Laptop",
@@ -112,7 +118,8 @@
       "specs": "Processor: AMD Ryzen 5 5500U\nRAM: 8GB DDR4 2666MHz\nStorage: 512GB M.2 PCIe NVMe SSD\nDisplay: 15.6 inch FHD Display",
       "image": "",
       "stock": "in",
-      "id": "p044"
+      "id": "p044",
+      "images": []
     },
     {
       "title": "HP Chromebook 11 G5 EE Celeron N3060 1.60GHz 4GB RAM 16GB SSD 11.6",
@@ -125,7 +132,8 @@
       "specs": "Processor: Intel Celeron N3060 (1.60GHz)\nRAM: 4GB LPDDR3 1600MHz\nStorage: 20GB eMMC\nDisplay: 11.6 inch HD Display",
       "image": "",
       "stock": "in",
-      "id": "p045"
+      "id": "p045",
+      "images": []
     },
     {
       "title": "HP EliteBook 1040 G7 Core i5 10th Gen 16GB RAM, SSD 256GB, X360 14\" Touch Used",
@@ -138,7 +146,8 @@
       "specs": "Processor: Intel Core i5 10th Genaration\nRAM: 16GB RAM\nStorage: 256GB Nvme\nDisplay: X360 14\" Touch\nCharger: Original Cgarger\nPower cable: Power cable\nIncluded: laptop Bag",
       "image": "",
       "stock": "in",
-      "id": "p046"
+      "id": "p046",
+      "images": []
     },
     {
       "title": "HP Elitebook 840 G7 Intel Core i5-1065G7 10th Gen RAM 8GB, SSD 256GB",
@@ -151,7 +160,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p047"
+      "id": "p047",
+      "images": []
     },
     {
       "title": "HP Elitebook 840 G8 8GB RAM, 256GB SSD",
@@ -164,7 +174,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p048"
+      "id": "p048",
+      "images": []
     },
     {
       "title": "HP Probook 440 G7 8/256",
@@ -177,7 +188,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p051"
+      "id": "p051",
+      "images": []
     },
     {
       "title": "HP Probook 440 G7 (Used) Core i5 10 Gen,RAM 8GB DDR4, SSD 256GB Nvme, 14\" FHD Display, Original Charger, Power Cable",
@@ -190,7 +202,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p052"
+      "id": "p052",
+      "images": []
     },
     {
       "title": "Microsoft Surface Go 3 (Intel Core i3-10100Y, 8GB RAM, 128GB SSD)",
@@ -203,7 +216,8 @@
       "specs": "Processor: Intel Core i3-10100Y 10th Generation\nRAM: 8GB LPDDR3 1866MHz\nStorage: 128GB PCIe NVMe SSD\nDisplay: 10.5 inch PixelSense Touch Display",
       "image": "",
       "stock": "in",
-      "id": "p061"
+      "id": "p061",
+      "images": []
     },
     {
       "title": "Microsoft Surface Laptop 5, i5 12th gen, 16/256",
@@ -216,20 +230,27 @@
       "specs": "Processor: Intel Core i5-1235U 12th Generation\nRAM: 16GB LPDDR5x\nStorage: 256GB M.2 PCIe NVMe SSD\nDisplay: 13.5 inch PixelSense Touch Display",
       "image": "",
       "stock": "in",
-      "id": "p062"
+      "id": "p062",
+      "images": []
     },
     {
-      "title": "Microsoft Surface Laptop SE Intel Celeron N4120 8GB DDR4 RAM 128GB eMMC 11.6 Inch HD Display Glacier Laptop",
+      "id": "p063",
       "category": "Laptop",
       "brand": "Microsoft",
       "condition": "",
-      "salePrice": 21900,
-      "regPrice": 0,
-      "desc": "",
-      "specs": "",
-      "image": "",
       "stock": "in",
-      "id": "p063"
+      "regPrice": 25000,
+      "salePrice": 21900,
+      "title": "Microsoft Surface Laptop SE Intel Celeron N4120 8GB DDR4 RAM 128GB eMMC 11.6 Inch HD Display Glacier Laptop",
+      "images": [
+        "img/p_mxou4tywev8v.jpg",
+        "img/p_mxou4u2dhnlz.jpg",
+        "img/p_mxou4u5j1ska.jpg",
+        "img/p_mxou4u8q1d8z.jpg"
+      ],
+      "image": "img/p_mxou4tywev8v.jpg",
+      "desc": "Microsoft Surface Laptop SE (Glacier) • Processor: Intel Celeron N4120 (Quad-Core, up to 2.60GHz) • RAM & Storage: 8GB DDR4 RAM | 128GB eMMC • Display: 11.6\" HD (1366x768) Compact Display • Graphics: Intel UHD Graphics 600 • Weight & Battery: Ultra-light 1.11kg | Long Battery Backup",
+      "specs": "সম্পূর্ণ স্পেসিফিকেশন (Full Specifications)\n\n• ব্র্যান্ড ও মডেল. Microsoft Surface Laptop SE (Glacier Edition)\n• প্রসেসর. Intel® Celeron® Processor N4120 (4 Cores, 4 Threads, 1.10 GHz up to 2.60 GHz Burst, 4MB Cache)\n• র‍্যাম (RAM). 8GB DDR4\n• স্টোরেজ. 128GB eMMC Flash Storage\n• ডিসপ্লে. 11.6-inch HD (1366 x 768, 135 PPI) TFT LCD Display, 16:9 Aspect Ratio (Non-Touch)\n• গ্রাফিক্স. Intel® UHD Graphics 600\n• পোর্ট ও কানেক্টিভিটি. 1x USB-C, 1x USB-A, 1x 3.5mm Headphone/Mic Combo Jack, 1x Barrel-type DC Power Port, Wi-Fi 5 (802.11ac), Bluetooth 5.0\n• ক্যামেরা ও অডিও. 1MP Front-facing 720p HD Webcam (30fps), Single Digital Microphone, 2W Stereo Speakers\n• কিবোর্ড ও বডি. Full-size Chiclet Keyboard, Precision Touchpad, Durable Glacier White Polycarbonate Plastic Body\n• ব্যাটারি ও ওজন. Up to 16 Hours Typical Battery Life, 1.11 kg (2.45 lbs)\n• অপারেটিং সিস্টেম."
     },
     {
       "title": "Galaxy S23 Ultra",
@@ -242,7 +263,8 @@
       "specs": "RAM: 12GB\nStorage: 256GB\nMain Camera: 200+10+10+12MP\nFront Camera: 12MP\nDisplay: 6.8''1440x3088p\nBattery: Li-Ion 5000mAh",
       "image": "",
       "stock": "in",
-      "id": "p040"
+      "id": "p040",
+      "images": []
     },
     {
       "title": "Oppo K14x",
@@ -255,7 +277,8 @@
       "specs": "RAM: 6GB\nStorage: 128GB\nMain Camera: 50+2MP\nFront Camera: 8MP\nDisplay: 6.75''720x1570p\nBattery: Li-Ion 7000mAh",
       "image": "",
       "stock": "in",
-      "id": "p075"
+      "id": "p075",
+      "images": []
     },
     {
       "title": "POCO C81x RAM 3GB, ROM 64GB",
@@ -268,7 +291,8 @@
       "specs": "IMEI: 867735080899092",
       "image": "",
       "stock": "in",
-      "id": "p077"
+      "id": "p077",
+      "images": []
     },
     {
       "title": "Vivo Y31Pro RAM 8GB, ROM 128GB",
@@ -281,7 +305,8 @@
       "specs": "IMEI: 866692085951934",
       "image": "",
       "stock": "in",
-      "id": "p096"
+      "id": "p096",
+      "images": []
     },
     {
       "title": "Dell E1920H 19inch Monito (Used)",
@@ -294,7 +319,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p028"
+      "id": "p028",
+      "images": []
     },
     {
       "title": "LG 27GL850 UltraGear — 22\" QHD 144Hz Nano IPS Gaming Monitor (Used)",
@@ -307,7 +333,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p055"
+      "id": "p055",
+      "images": []
     },
     {
       "title": "LG 27GL850 UltraGear — 27\" QHD 144Hz Nano IPS Gaming Monitor (Used)",
@@ -320,7 +347,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p056"
+      "id": "p056",
+      "images": []
     },
     {
       "title": "ORICO Enclosure 2.5 inch Hard Drive Transparent chassis",
@@ -333,7 +361,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p076"
+      "id": "p076",
+      "images": []
     },
     {
       "title": "SSD M.2 SATA, Kioxia Corporation",
@@ -346,7 +375,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p082"
+      "id": "p082",
+      "images": []
     },
     {
       "title": "SSD Nvme Toshiba Memory Corporation (XG5 Series)",
@@ -359,7 +389,8 @@
       "specs": "Brand & Series: Toshiba Memory Corporation (XG5 Series)\nModel Number: KXG50ZNV256G\nHP Part Number: 934100-001\nCapacity: 256 GB\nForm Factor: M.2 2280 (22mm wide × 80mm long, single-sided)\nInterface & Protocol: PCIe Gen3 x4, NVMe 1.2.1\nNAND Flash Type: 64-layer 3D TLC (BiCS FLASH)\nSequential Read Speed: Up to 2,700 MB/s\nSequential Write Speed: Up to 1,050 MB/s\nPower Rating: DC +3.3V, 1.8A\nManufacture Date: December 19, 2017 (Made in Philippines)",
       "image": "",
       "stock": "in",
-      "id": "p083"
+      "id": "p083",
+      "images": []
     },
     {
       "title": "TwinMOS H2Ultra SSD 2.5'' SOLID STATE DRIVE 1TB",
@@ -372,7 +403,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p093"
+      "id": "p093",
+      "images": []
     },
     {
       "title": "A4tech KRS-83",
@@ -385,7 +417,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p003"
+      "id": "p003",
+      "images": []
     },
     {
       "title": "A4tech OP-330 USB Optical",
@@ -398,7 +431,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p004"
+      "id": "p004",
+      "images": []
     },
     {
       "title": "A4tech OP-620 USB Optical",
@@ -411,7 +445,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p005"
+      "id": "p005",
+      "images": []
     },
     {
       "title": "Aptech USB Mini Keyboard P-274",
@@ -424,7 +459,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p009"
+      "id": "p009",
+      "images": []
     },
     {
       "title": "HP Gaming Mouse X66",
@@ -437,7 +473,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p049"
+      "id": "p049",
+      "images": []
     },
     {
       "title": "MAXCON PRO GAMING KEYBOARD",
@@ -450,7 +487,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p058"
+      "id": "p058",
+      "images": []
     },
     {
       "title": "Mouse Pad Apple H3",
@@ -463,7 +501,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p065"
+      "id": "p065",
+      "images": []
     },
     {
       "title": "Mouse Pad Apple Normal L11",
@@ -476,7 +515,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p066"
+      "id": "p066",
+      "images": []
     },
     {
       "title": "Mouse Pad Big Size",
@@ -489,7 +529,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p067"
+      "id": "p067",
+      "images": []
     },
     {
       "title": "Mouse Pad Colour F3",
@@ -502,7 +543,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p068"
+      "id": "p068",
+      "images": []
     },
     {
       "title": "Mouse Pad G2",
@@ -515,7 +557,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p069"
+      "id": "p069",
+      "images": []
     },
     {
       "title": "Mouse Pad Medium Size",
@@ -528,7 +571,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p070"
+      "id": "p070",
+      "images": []
     },
     {
       "title": "Mouse Pad Q3",
@@ -541,7 +585,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p071"
+      "id": "p071",
+      "images": []
     },
     {
       "title": "RANZ LED Backlight Keyboard SPD-800",
@@ -554,7 +599,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p079"
+      "id": "p079",
+      "images": []
     },
     {
       "title": "Rapoo GK500 Backlit Mechanical Gaming Keyboard",
@@ -567,7 +613,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p080"
+      "id": "p080",
+      "images": []
     },
     {
       "title": "2 Port XPON ONU",
@@ -580,7 +627,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p001"
+      "id": "p001",
+      "images": []
     },
     {
       "title": "Beldo Route XP8421C",
@@ -593,7 +641,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p013"
+      "id": "p013",
+      "images": []
     },
     {
       "title": "Beldon Fiber Optic Patch Coard",
@@ -606,7 +655,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p014"
+      "id": "p014",
+      "images": []
     },
     {
       "title": "Beldon Fiber Optic Patch Cord",
@@ -619,7 +669,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p015"
+      "id": "p015",
+      "images": []
     },
     {
       "title": "Beldon PLC Splitter 1*2",
@@ -632,7 +683,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p016"
+      "id": "p016",
+      "images": []
     },
     {
       "title": "Beldon PLC Splitter 1*4",
@@ -645,7 +697,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p017"
+      "id": "p017",
+      "images": []
     },
     {
       "title": "Beldon PLC Splitter 1*8",
@@ -658,7 +711,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p018"
+      "id": "p018",
+      "images": []
     },
     {
       "title": "Beldon PLC Splitter 80:20",
@@ -671,7 +725,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p019"
+      "id": "p019",
+      "images": []
     },
     {
       "title": "beldon Xpon Onue",
@@ -684,7 +739,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p020"
+      "id": "p020",
+      "images": []
     },
     {
       "title": "Cat6 UTP Cable 24A",
@@ -697,7 +753,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p023"
+      "id": "p023",
+      "images": []
     },
     {
       "title": "Cudy WR300",
@@ -710,7 +767,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p025"
+      "id": "p025",
+      "images": []
     },
     {
       "title": "DBC 1GE XPON ONU",
@@ -723,7 +781,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p026"
+      "id": "p026",
+      "images": []
     },
     {
       "title": "Ethernet sort cable",
@@ -736,7 +795,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p037"
+      "id": "p037",
+      "images": []
     },
     {
       "title": "FPS-1 HEAT-SHRINK SPLICE PROTECTOR FOR O.F",
@@ -749,7 +809,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p039"
+      "id": "p039",
+      "images": []
     },
     {
       "title": "Mercusys MW330SP",
@@ -762,7 +823,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p060"
+      "id": "p060",
+      "images": []
     },
     {
       "title": "Netis W4",
@@ -775,7 +837,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p072"
+      "id": "p072",
+      "images": []
     },
     {
       "title": "Netis WF2419E",
@@ -788,7 +851,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p073"
+      "id": "p073",
+      "images": []
     },
     {
       "title": "Nonap 300 WiFi + BT Adapter 2 in 1",
@@ -801,7 +865,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p074"
+      "id": "p074",
+      "images": []
     },
     {
       "title": "RJ 45 Connector optilink",
@@ -814,7 +879,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p081"
+      "id": "p081",
+      "images": []
     },
     {
       "title": "Syrotech Router SY 1200 AC",
@@ -827,7 +893,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p086"
+      "id": "p086",
+      "images": []
     },
     {
       "title": "TBS XPONE ONU",
@@ -840,7 +907,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p087"
+      "id": "p087",
+      "images": []
     },
     {
       "title": "Tenda AC3 Router",
@@ -853,7 +921,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p088"
+      "id": "p088",
+      "images": []
     },
     {
       "title": "Tenda Wifi6",
@@ -866,7 +935,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p089"
+      "id": "p089",
+      "images": []
     },
     {
       "title": "TG BOX 4port",
@@ -879,7 +949,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p091"
+      "id": "p091",
+      "images": []
     },
     {
       "title": "TG BOX MINI",
@@ -892,7 +963,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p092"
+      "id": "p092",
+      "images": []
     },
     {
       "title": "Vsol V2801SG XPON (G/Epon) Single Port ONU",
@@ -905,7 +977,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p097"
+      "id": "p097",
+      "images": []
     },
     {
       "title": "AIRMARS CC 705 DATA CABLE C to C",
@@ -918,7 +991,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p006"
+      "id": "p006",
+      "images": []
     },
     {
       "title": "ATOM 100W CABLE USB to C",
@@ -931,7 +1005,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p011"
+      "id": "p011",
+      "images": []
     },
     {
       "title": "Baseus GaN5 Pro Fast Charger 2C+U 65W CN Adapter",
@@ -944,7 +1019,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p012"
+      "id": "p012",
+      "images": []
     },
     {
       "title": "Blue Pin Original Charger 45W",
@@ -957,7 +1033,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p021"
+      "id": "p021",
+      "images": []
     },
     {
       "title": "CABLE POWER CABLE NON-BRAND 1.5 METER FOR PRINTER",
@@ -970,7 +1047,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p022"
+      "id": "p022",
+      "images": []
     },
     {
       "title": "Dell 65w mota pin Oiginal Charger",
@@ -983,7 +1061,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p027"
+      "id": "p027",
+      "images": []
     },
     {
       "title": "Dell laptop Charger 65 C type",
@@ -996,7 +1075,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p031"
+      "id": "p031",
+      "images": []
     },
     {
       "title": "FONENG FAST DATA CABLE",
@@ -1009,7 +1089,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p038"
+      "id": "p038",
+      "images": []
     },
     {
       "title": "HOCO X88 B Type CABLE",
@@ -1022,7 +1103,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p043"
+      "id": "p043",
+      "images": []
     },
     {
       "title": "HP laptop Charger C Type 65W Original",
@@ -1035,7 +1117,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p050"
+      "id": "p050",
+      "images": []
     },
     {
       "title": "Laptop Power Cable 3pin",
@@ -1048,7 +1131,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p054"
+      "id": "p054",
+      "images": []
     },
     {
       "title": "LS power H Bluepin Charger 65w",
@@ -1061,7 +1145,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p057"
+      "id": "p057",
+      "images": []
     },
     {
       "title": "Mini DC UPS WGP OPTIMA 103E",
@@ -1074,7 +1159,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p064"
+      "id": "p064",
+      "images": []
     },
     {
       "title": "POWER ADAPTER 12V1A",
@@ -1087,7 +1173,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p078"
+      "id": "p078",
+      "images": []
     },
     {
       "title": "Surface Laptop Charger 44W",
@@ -1100,7 +1187,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p084"
+      "id": "p084",
+      "images": []
     },
     {
       "title": "Surface Laptop Charger 65W",
@@ -1113,7 +1201,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p085"
+      "id": "p085",
+      "images": []
     },
     {
       "title": "VALDUS 3A 1M Charging DATA Cable",
@@ -1126,7 +1215,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p095"
+      "id": "p095",
+      "images": []
     },
     {
       "title": "4PORT 3.0 USB HUB 303",
@@ -1139,7 +1229,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p002"
+      "id": "p002",
+      "images": []
     },
     {
       "title": "AIRMARS Ultra Alkaline AAAx2 LR03 1.5V Battery",
@@ -1152,7 +1243,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p007"
+      "id": "p007",
+      "images": []
     },
     {
       "title": "AIRMARS Ultra Alkaline AAx2 LR6 1.5V Battery",
@@ -1165,7 +1257,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p008"
+      "id": "p008",
+      "images": []
     },
     {
       "title": "Aptech W61 PRO MAX",
@@ -1178,7 +1271,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p010"
+      "id": "p010",
+      "images": []
     },
     {
       "title": "CLEANING KIT NON Brand 60ML",
@@ -1191,7 +1285,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p024"
+      "id": "p024",
+      "images": []
     },
     {
       "title": "DT- LINK 4 PORT HUB DT-608 USB 3.0",
@@ -1204,7 +1299,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p035"
+      "id": "p035",
+      "images": []
     },
     {
       "title": "DT-Link 4 port HUB",
@@ -1217,7 +1313,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p036"
+      "id": "p036",
+      "images": []
     },
     {
       "title": "Game vally CP72",
@@ -1230,7 +1327,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p041"
+      "id": "p041",
+      "images": []
     },
     {
       "title": "Handboss Universal Foam Cleaning Agent 650ml",
@@ -1243,7 +1341,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p042"
+      "id": "p042",
+      "images": []
     },
     {
       "title": "HP V3100",
@@ -1256,7 +1355,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p053"
+      "id": "p053",
+      "images": []
     },
     {
       "title": "Maxell Lihium Battery BOIS Battery",
@@ -1269,7 +1369,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p059"
+      "id": "p059",
+      "images": []
     },
     {
       "title": "TESA PVC TAPE",
@@ -1282,7 +1383,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p090"
+      "id": "p090",
+      "images": []
     },
     {
       "title": "TX 100 Pro TV 4k UHD 16GB RAM, 256GB SSD",
@@ -1295,7 +1397,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p094"
+      "id": "p094",
+      "images": []
     },
     {
       "title": "WiWu Microphone MIC3990",
@@ -1308,7 +1411,8 @@
       "specs": "",
       "image": "",
       "stock": "in",
-      "id": "p098"
+      "id": "p098",
+      "images": []
     }
   ],
   "features": [
@@ -1405,5 +1509,6 @@
       "name": "Accessories",
       "icon": "🧰"
     }
-  ]
+  ],
+  "videos": []
 }
