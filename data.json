@@ -38,18 +38,24 @@
   },
   "products": [
     {
-      "title": "Dell Inspiron 13 2in1 Processor Core i5 5th gen, RAM 8GB DDR3L, SSD 256GB, 13.3 inch touch Display",
+      "id": "p029",
       "category": "Laptop",
       "brand": "Dell",
       "condition": "",
-      "salePrice": 26000,
-      "regPrice": 0,
-      "desc": "Intel Core i5-5200U 5th Generation • 8GB DDR3L 1600MHz • 256GB SATA SSD • 13.3 inch FHD Touch Display",
-      "specs": "Processor: Intel Core i5-5200U 5th Generation\nRAM: 8GB DDR3L 1600MHz\nStorage: 256GB SATA SSD\nDisplay: 13.3 inch FHD Touch Display",
-      "image": "",
       "stock": "in",
-      "id": "p029",
-      "images": []
+      "regPrice": 36000,
+      "salePrice": 26000,
+      "title": "Dell Inspiron 13 2in1 Processor Core i5 5th gen, RAM 8GB DDR3L, SSD 256GB, 13.3 inch touch Display",
+      "images": [
+        "img/p_mxov63p9fbdf.jpg",
+        "img/p_mxov637vtg5y.jpg",
+        "img/p_mxov63cls0jt.jpg",
+        "img/p_mxov63gwmlb1.jpg",
+        "img/p_mxov63l4j4j0.jpg"
+      ],
+      "image": "img/p_mxov63p9fbdf.jpg",
+      "desc": "Dell Inspiron 13 2-in-1 একটি ৩৬০-ডিগ্রি ফোল্ডেবল (x360) টাচস্ক্রিন ল্যাপটপ, যা একই সাথে ল্যাপটপ এবং ট্যাবলেট হিসেবে ব্যবহার করা যায়। এতে রয়েছে Intel Core i5 (5th Generation) প্রসেসর, 8GB DDR3L RAM এবং সুপার-ফাস্ট 256GB SSD, যা দৈনন্দিন অফিসের কাজ, ফ্রিল্যান্সিং, ওয়েব ব্রাউজিং এবং অনলাইন ক্লাসের জন্য স্মুথ পারফরম্যান্স নিশ্চিত করে। ১৩.৩ ইঞ্চির ক্রিস্টাল-ক্লিয়ার টাচ ডিসপ্লে এবং হালকা-পাতলা ডিজাইনের কারণে এটি সহজেই যেকোনো জায়গায় বহন করা যায়।",
+      "specs": "স্পেসিফিকেশন (Specifications)\n\nব্র্যান্ড ও মডেল : Dell Inspiron 13 2-in-1 (7348 / 7352 Series)\nপ্রসেসর : Intel® Core™ i5-5200U (5th Generation, 2.20 GHz up to 2.70 GHz, 3MB Cache)\nর‍্যাম (RAM) : 8GB DDR3L (1600 MHz)\nস্টোরেজ : 256GB SSD (High-Speed Storage)\nডিসপ্লে : 13.3-inch HD / Full HD (1920 x 1080) IPS LED Touchscreen Display (360° Convertible)\nগ্রাফিক্স : Intel® HD Graphics 5500\nকিবোর্ড : Backlit Keyboard (মডেল ভেদে) ও Precision Touchpad\nপোর্ট ও কানেক্টিভিটি : 2x USB 3.0, 1x USB 2.0, 1x HDMI, SD Card Reader, Audio Combo Jack, Wi-Fi, Bluetooth 4.0\nক্যামেরা ও অডিও : 720p HD Webcam, Dual Array Microphone, Waves MaxxAudio® Stereo Speakers\nব্যাটারি ও ওজন : 3-Cell Battery (43WHr), ওজন প্রায় ১.৬৭ কেজি\nঅপারেটিং সিস্টেম : Windows 10 / 11 Pro"
     },
     {
       "title": "Dell Inspiron 15 3000 core i3 11thgen ram 8gb nvme ssd 256gb,hdd1tb",
