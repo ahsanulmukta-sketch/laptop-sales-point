@@ -12,10 +12,10 @@
     "announce": "🛡 15 Days Replacement Warranty   •   🔧 1 Year Free Service Warranty   •   🎁 Free Bag & Original Charger   •   🚚 Cash on Delivery Across Bangladesh",
     "hours": "",
     "fbUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "https://www.youtube.com/@laptopsalespoint5792"
   },
   "banners": {
-    "bannerImg": "img/banner.jpg",
+    "bannerImg": "img/logo_mxoudyrm7xjy.jpg",
     "slides": [
       "img/shop-wide.jpg"
     ],
@@ -1510,5 +1510,10 @@
       "icon": "🧰"
     }
   ],
-  "videos": []
+  "videos": [
+    {
+      "title": "Surface Laptop Go Core i5 10th Gen 8GB RAM 256GB SSD 12.4\" Multi Touch Display Platinum Silver 44",
+      "url": "https://www.youtube.com/watch?v=fz3MPsPd-rU"
+    }
+  ]
 }
