@@ -255,6 +255,13 @@ footer{background:var(--nav2);color:#ddd;padding:38px 14px 24px}
   .cgrid{margin-top:-20px}.fade{height:60px}.dots{bottom:22px}
 }
 @media(max-width:700px){.bbar{display:grid}body{padding-bottom:58px}.cgrid{gap:10px}.dg{grid-template-columns:1fr}.grid.list .pc{flex-direction:column}.grid.list .pimg{width:100%}.pimg img{height:140px}.pp .a{font-size:20px}.fwa{bottom:70px}.box{padding:14px 12px}}
+.vbtn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:10px;padding:10px 14px;border:1px solid #c00;border-radius:8px;background:#fff;color:#c00;font-weight:700;font-size:14px;cursor:pointer}
+.vbtn:hover{background:#c00;color:#fff}
+#vidOv{position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:9999;display:none;align-items:center;justify-content:center;padding:14px}
+#vidOv.open{display:flex}
+#vidOv .vbox{position:relative;width:100%;max-width:900px;aspect-ratio:16/9;background:#000;border-radius:8px}
+#vidOv iframe{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:8px}
+#vidOv .vx{position:absolute;right:0;top:-42px;background:#fff;border:none;border-radius:50%;width:34px;height:34px;font-size:20px;cursor:pointer}
 </style>
 </head>
 <body>
@@ -614,7 +621,7 @@ function showProduct(id){
   $('#prodView').innerHTML=`
   <div class="crumb"><a data-home>Home</a> › ${p.category?`<a data-cf="${esc(p.category)}">${esc(p.category)}</a> › `:''}<span>${esc(p.title)}</span></div>
   <div class="pdp">
-    <div>${d?`<span class="dbadge">-${d}%</span>`:''}${galHtml(p)}</div>
+    <div>${d?`<span class="dbadge">-${d}%</span>`:''}${galHtml(p)}${vidBtn(p)}</div>
     <div>
       <h1>${esc(p.title)}</h1>
       <div class="meta">${meta}</div>
@@ -679,6 +686,25 @@ document.addEventListener('click',e=>{
 });
 let gx=0;document.addEventListener('touchstart',e=>{if(e.target.closest('#gMainBox'))gx=e.touches[0].clientX},{passive:true});
 document.addEventListener('touchend',e=>{if(!e.target.closest('#gMainBox'))return;const dx=e.changedTouches[0].clientX-gx;if(Math.abs(dx)>45&&gal.list.length>1)gSet(gal.i+(dx<0?1:-1))},{passive:true});
+
+/* ---------- YouTube video ---------- */
+function ytId(u){u=String(u||'').trim();if(!u)return '';
+  if(/^[\w-]{11}$/.test(u))return u;
+  const m=u.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:.*&)?v=|embed\/|shorts\/|live\/|v\/))([\w-]{11})/);
+  return m?m[1]:''}
+function vidBtn(p){const id=ytId(p.video||p.youtube||p.videoUrl);
+  return id?`<button class="vbtn" onclick="openVid('${id}')">▶ ভিডিও দেখুন (YouTube)</button>`:''}
+function openVid(id){let o=document.getElementById('vidOv');
+  if(!o){o=document.createElement('div');o.id='vidOv';
+    o.innerHTML='<div class="vbox"><button class="vx" aria-label="Close">×</button><div id="vidBox"></div></div>';
+    o.addEventListener('click',e=>{if(e.target===o||e.target.classList.contains('vx'))closeVid()});
+    document.body.appendChild(o)}
+  document.getElementById('vidBox').innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+  o.classList.add('open');document.body.style.overflow='hidden'}
+function closeVid(){const o=document.getElementById('vidOv');if(!o)return;
+  document.getElementById('vidBox').innerHTML='';o.classList.remove('open');
+  if(!document.querySelector('.ov.open'))document.body.style.overflow=''}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeVid()});
 function askWa(id){const p=P(id);if(p)window.open(waLink(`হ্যালো, "${p.title}" এখন কি পাওয়া যাবে?`),'_blank')}
 function shareP(id){const u=location.origin+location.pathname+'#p='+encodeURIComponent(id);const p=P(id);
   if(navigator.share)navigator.share({title:p.title,url:u}).catch(()=>{});else if(navigator.clipboard)navigator.clipboard.writeText(u).then(()=>toast('🔗 লিংক কপি হয়েছে'));else prompt('Link:',u)}
